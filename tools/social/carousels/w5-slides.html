@@ -1,0 +1,118 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;font-family:Inter,sans-serif;color:#fff}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;
+  background:radial-gradient(1200px 900px at 20% 0%,#3a2a6b 0%,#2a1f4d 35%,#0d0b16 100%);
+  padding:96px 88px;display:flex;flex-direction:column;margin-bottom:20px}
+.top{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:30px;color:#b9aee0}
+.brand{display:flex;align-items:center;gap:16px;color:#fff;font-weight:700}
+.brand svg{width:56px;height:56px}
+.count{font-size:28px;color:#8f84b8}
+h1{font-family:'Inter Display',Inter;font-weight:900;font-size:104px;line-height:1.02;letter-spacing:-2px;margin-top:120px}
+h2{font-family:'Inter Display',Inter;font-weight:900;font-size:76px;line-height:1.05;letter-spacing:-1.5px;margin-top:56px}
+.kicker{font-weight:800;font-size:32px;color:#FF5C8A;letter-spacing:3px;text-transform:uppercase;margin-top:64px}
+mark{background:#FFD43B;color:#0d0b16;padding:0 14px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.y{color:#FFD43B}
+.sub{font-size:40px;color:#cfc6ef;margin-top:36px;line-height:1.3;font-weight:500}
+.swipe{position:absolute;right:88px;bottom:96px;font-size:34px;font-weight:700;color:#FFD43B}
+.foot{position:absolute;left:88px;bottom:96px;font-size:30px;color:#8f84b8;font-weight:600}
+.spark{position:absolute;right:90px;top:250px;width:140px}
+.pair{display:flex;gap:56px;justify-content:center;margin-top:auto;margin-bottom:0}
+.ph{width:350px;height:600px;border-radius:44px;position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#4a5866,#232b33);border:6px solid #0d0b16;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.ph .head{position:absolute;left:50%;top:120px;width:150px;height:150px;border-radius:50%;background:#6b7884;transform:translateX(-50%)}
+.ph .body{position:absolute;left:50%;top:285px;width:270px;height:420px;border-radius:120px 120px 0 0;background:#6b7884;transform:translateX(-50%)}
+.ph.bright{background:linear-gradient(160deg,#fff6d9,#ffe9a8)}
+.ph.bright .head,.ph.bright .body{background:#f3d98b}
+.cap{position:absolute;left:24px;right:24px;text-align:center;font-weight:900;text-transform:uppercase}
+.lab{position:absolute;top:-2px;left:50%;transform:translateX(-50%);}
+.tag{display:block;text-align:center;font-size:34px;font-weight:800;margin-top:22px}
+.bad{color:#FF5C8A}.good{color:#7CF29A}
+.ui{position:absolute;right:16px;bottom:60px;display:flex;flex-direction:column;gap:22px}
+.ui i{display:block;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.85)}
+.uitxt{position:absolute;left:22px;right:80px;bottom:30px}
+.uitxt b{display:block;height:20px;border-radius:10px;background:rgba(255,255,255,.85);margin-top:12px}
+.zone{position:absolute;left:0;right:0;bottom:0;height:190px;background:repeating-linear-gradient(45deg,rgba(255,92,138,.18) 0 14px,transparent 14px 28px)}
+.wrap{display:flex;flex-direction:column;align-items:center}
+.drop{margin:auto auto 80px;width:820px;height:520px;border:6px dashed #FFD43B;border-radius:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;background:rgba(255,212,59,.06)}
+.drop .ic{width:140px;height:140px;border-radius:32px;background:#FFD43B;display:flex;align-items:center;justify-content:center}
+.drop p{font-size:44px;font-weight:800}
+.drop small{font-size:30px;color:#b9aee0}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:auto;margin-bottom:80px}
+.chip{height:200px;border-radius:32px;background:#1b1533;border:3px solid #3a2f63;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}
+.chip .n{font-size:28px;color:#b9aee0;font-weight:700}
+.chip .w{font-size:56px;font-weight:900;text-transform:uppercase}
+.list{margin-top:auto;margin-bottom:80px;display:flex;flex-direction:column;gap:26px}
+.li{display:flex;align-items:center;gap:28px;font-size:44px;font-weight:700;background:#1b1533;border:3px solid #3a2f63;border-radius:28px;padding:30px 36px}
+.li .ck{width:64px;height:64px;border-radius:50%;background:#FFD43B;color:#0d0b16;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:40px;flex:none}
+.cta{margin:auto 0 0;text-align:center}
+.cta .logo{width:220px;height:220px;margin:0 auto 48px}
+.cta .url{display:inline-block;background:#FFD43B;color:#0d0b16;font-weight:900;font-size:64px;padding:26px 56px;border-radius:999px;margin-top:48px}
+.cta .bio{font-size:38px;color:#cfc6ef;margin-top:30px;font-weight:600}
+.bar{height:16px;border-radius:8px;background:#3a2f63;overflow:hidden;width:700px;margin:0 auto}
+.bar span{display:block;height:100%;width:72%;background:linear-gradient(90deg,#FFD43B,#FF5C8A)}
+.style-row{display:flex;align-items:center;gap:40px;margin-top:auto;margin-bottom:60px}
+.big{flex:none;width:430px;height:430px;border-radius:40px;background:linear-gradient(160deg,#4a5866,#232b33);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;font-size:58px;font-weight:900;text-transform:uppercase;border:6px solid #0d0b16;box-shadow:0 20px 60px rgba(0,0,0,.5);text-align:center;line-height:1.1}
+.big.bright{background:linear-gradient(160deg,#fff6d9,#ffe9a8)}
+.big.night{background:linear-gradient(160deg,#141a3a,#05060f)}
+.uses{display:flex;flex-direction:column;gap:20px}
+.uses div{font-size:38px;font-weight:700;background:#1b1533;border:3px solid #3a2f63;border-radius:24px;padding:20px 28px}
+.num{font-family:'Inter Display',Inter;font-weight:900;font-size:220px;line-height:1;color:#FFD43B;margin-top:40px}
+.demo{margin:auto 0 70px;display:flex;justify-content:center}
+.demo .big{width:640px;height:520px;font-size:72px}
+</style></head><body>
+<template id="logo"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#1b1533"/><g transform="rotate(-6 32 33)"><rect x="9" y="19" width="46" height="28" rx="7" fill="#FFD43B"/><polyline points="17,26 23.5,40 32,28.5 40.5,40 47,26" fill="none" stroke="#0d0b16" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M51 6c1 5 2.2 6.2 7 7c-4.8.8-6 2-7 7c-1-5-2.2-6.2-7-7c4.8-.8 6-2 7-7z" fill="#FF5C8A"/></svg></template>
+<!-- Carousel E: hooks -->
+<section class="s" id="e1" data-set="carrusel-E-hooks"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">1/7</div></div>
+<svg class="spark" viewBox="0 0 24 24"><path d="M12 0c1 6 3 9 12 12c-9 3-11 6-12 12c-1-6-3-9-12-12c9-3 11-6 12-12z" fill="#FF5C8A"/></svg>
+<div class="kicker">Hooks · sound off</div><h1>Your first 3 words decide if they <mark>stay</mark></h1>
+<div class="sub">5 caption rules for hooks that work on mute.</div><div class="swipe">Swipe →</div></section>
+<section class="s" id="e2" data-set="carrusel-E-hooks"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">2/7</div></div>
+<div class="kicker">Rule 1</div><h2>Caption from frame one</h2><div class="sub">No intro, no logo first. The first word is on screen at 0.0 s.</div>
+<div class="demo"><div class="big"><span style="-webkit-text-stroke:10px #000;paint-order:stroke fill">WAIT, <span class="y">WHAT?</span></span></div></div></section>
+<section class="s" id="e3" data-set="carrusel-E-hooks"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">3/7</div></div>
+<div class="kicker">Rule 2</div><h2>Color the hook word</h2><div class="sub">One word in yellow. The eye lands there first.</div>
+<div class="demo"><div class="big"><span style="-webkit-text-stroke:10px #000;paint-order:stroke fill">STOP <span class="y">SCROLLING</span></span></div></div></section>
+<section class="s" id="e4" data-set="carrusel-E-hooks"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">4/7</div></div>
+<div class="kicker">Rule 3</div><h2>Ask, don't tell</h2><div class="sub">A question on screen makes people wait for the answer.</div>
+<div class="pair" style="margin-bottom:60px"><div class="wrap"><div class="big" style="width:400px;height:400px;font-size:46px"><span style="-webkit-text-stroke:8px #000;paint-order:stroke fill">HERE ARE SOME TIPS</span></div><span class="tag bad">✗ Tells</span></div>
+<div class="wrap"><div class="big" style="width:400px;height:400px;font-size:46px"><span style="-webkit-text-stroke:8px #000;paint-order:stroke fill">WHY NOBODY <span class="y">WATCHES</span>?</span></div><span class="tag good">✓ Asks</span></div></div></section>
+<section class="s" id="e5" data-set="carrusel-E-hooks"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">5/7</div></div>
+<div class="kicker">Rule 4</div><h2>3 words per line, max</h2><div class="sub">A hook is read in half a second. Short lines win.</div>
+<div class="demo"><div class="big"><span style="-webkit-text-stroke:10px #000;paint-order:stroke fill">THIS <span class="y">CHANGED</span><br>EVERYTHING</span></div></div></section>
+<section class="s" id="e6" data-set="carrusel-E-hooks"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">6/7</div></div>
+<div class="kicker">Rule 5</div><h2>Show the payoff early</h2><div class="sub">Tease the result in second one. Explain it after.</div>
+<div class="list"><div class="li"><span class="ck">1</span>0 s · the result</div><div class="li"><span class="ck">2</span>3 s · how you got there</div><div class="li"><span class="ck">3</span>end · what to do next</div></div></section>
+<section class="s" id="e7" data-set="carrusel-E-hooks"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">7/7</div></div>
+<div class="cta"><div class="logo L"></div><h2 style="margin-top:0">Hooks that read <span class="y">on mute</span></h2>
+<div class="sub">Word-by-word animated captions in your browser. Free, no sign-up.</div>
+<div class="url">wordflare.app</div><div class="bio">Link in bio 👆</div></div></section>
+
+<!-- Carousel F: burned-in vs SRT -->
+<section class="s" id="f1" data-set="carrusel-F-srt"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">1/6</div></div>
+<svg class="spark" viewBox="0 0 24 24"><path d="M12 0c1 6 3 9 12 12c-9 3-11 6-12 12c-1-6-3-9-12-12c9-3 11-6 12-12z" fill="#FF5C8A"/></svg>
+<div class="kicker">Captions 101</div><h1>Burned-in captions or an <mark>SRT</mark> file?</h1>
+<div class="sub">They're not the same thing. Here's when to use each.</div><div class="swipe">Swipe →</div></section>
+<section class="s" id="f2" data-set="carrusel-F-srt"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">2/6</div></div>
+<div class="kicker">Option 1</div><h2>Burned-in</h2><div class="sub">The captions are part of the video image. Everyone sees them.</div>
+<div class="list"><div class="li"><span class="ck">✓</span>Animated, word-by-word styles</div><div class="li"><span class="ck">✓</span>Always on, even on mute</div><div class="li"><span class="ck">✓</span>Same look on every app</div></div></section>
+<section class="s" id="f3" data-set="carrusel-F-srt"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">3/6</div></div>
+<div class="kicker">Option 2</div><h2>SRT file</h2><div class="sub">A small text file with each line and its timing. The player shows it.</div>
+<div class="list"><div class="li"><span class="ck">✓</span>Viewers turn it on or off</div><div class="li"><span class="ck">✓</span>Easy to fix a typo later</div><div class="li"><span class="ck">✓</span>Platforms can read the text</div></div></section>
+<section class="s" id="f4" data-set="carrusel-F-srt"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">4/6</div></div>
+<div class="kicker">Cheat sheet</div><h2>Which one where?</h2>
+<div class="list"><div class="li" style="justify-content:space-between">Reels · TikTok · Shorts<span class="y">Burned-in</span></div><div class="li" style="justify-content:space-between">Stories<span class="y">Burned-in</span></div><div class="li" style="justify-content:space-between">YouTube long videos<span class="y">SRT</span></div><div class="li" style="justify-content:space-between">Courses · webinars<span class="y">SRT</span></div></div></section>
+<section class="s" id="f5" data-set="carrusel-F-srt"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">5/6</div></div>
+<div class="kicker">Pro move</div><h2>Make <span class="y">both</span> at once</h2><div class="sub">Same captions, two files: the video for Reels and the .srt for YouTube.</div>
+<div class="pair" style="margin-bottom:60px"><div class="wrap"><div class="big" style="width:400px;height:400px;font-size:60px">🎬<br>.MP4</div><span class="tag good">Burned-in</span></div>
+<div class="wrap"><div class="big night" style="width:400px;height:400px;font-size:60px">📄<br>.SRT</div><span class="tag good">Subtitle file</span></div></div></section>
+<section class="s" id="f6" data-set="carrusel-F-srt"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">6/6</div></div>
+<div class="cta"><div class="logo L"></div><h2 style="margin-top:0">Get the video <span class="y">and</span> the .srt</h2>
+<div class="sub">Free, in your browser. Your video never leaves your device.</div>
+<div class="url">wordflare.app</div><div class="bio">Link in bio 👆</div></div></section>
+<script>
+const t=document.getElementById('logo').innerHTML;
+document.querySelectorAll('.L').forEach(e=>e.innerHTML=t);
+</script>
