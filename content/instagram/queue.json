@@ -154,7 +154,7 @@
   "id": "w5-reel-before-after",
   "at": "2026-12-01T21:00:00Z",
   "type": "REELS",
-  "approved": false,
+  "approved": true,
   "media": [
    "social/ig/w5/reel-before-after.mp4"
   ],
@@ -167,7 +167,7 @@
   "id": "w5-story-before-after",
   "at": "2026-12-01T21:00:00Z",
   "type": "STORY",
-  "approved": false,
+  "approved": true,
   "after": "w5-reel-before-after",
   "media": [
    "social/ig/w5/reel-before-after.mp4"
@@ -177,7 +177,7 @@
   "id": "w5-carousel-hooks",
   "at": "2026-12-02T21:00:00Z",
   "type": "CAROUSEL",
-  "approved": false,
+  "approved": true,
   "media": [
    "social/ig/w5/carousel-e-1.jpg",
    "social/ig/w5/carousel-e-2.jpg",
@@ -193,7 +193,7 @@
   "id": "w5-story-hooks",
   "at": "2026-12-02T21:00:00Z",
   "type": "STORY",
-  "approved": false,
+  "approved": true,
   "after": "w5-carousel-hooks",
   "media": [
    "social/ig/w5/story-carousel-e-1.jpg"
@@ -203,7 +203,7 @@
   "id": "w5-reel-languages",
   "at": "2026-12-03T21:00:00Z",
   "type": "REELS",
-  "approved": false,
+  "approved": true,
   "media": [
    "social/ig/w5/reel-any-language.mp4"
   ],
@@ -216,7 +216,7 @@
   "id": "w5-story-languages",
   "at": "2026-12-03T21:00:00Z",
   "type": "STORY",
-  "approved": false,
+  "approved": true,
   "after": "w5-reel-languages",
   "media": [
    "social/ig/w5/reel-any-language.mp4"
@@ -226,7 +226,7 @@
   "id": "w5-carousel-srt",
   "at": "2026-12-04T21:00:00Z",
   "type": "CAROUSEL",
-  "approved": false,
+  "approved": true,
   "media": [
    "social/ig/w5/carousel-f-1.jpg",
    "social/ig/w5/carousel-f-2.jpg",
@@ -241,7 +241,7 @@
   "id": "w5-story-srt",
   "at": "2026-12-04T21:00:00Z",
   "type": "STORY",
-  "approved": false,
+  "approved": true,
   "after": "w5-carousel-srt",
   "media": [
    "social/ig/w5/story-carousel-f-1.jpg"
@@ -251,7 +251,7 @@
   "id": "w5-reel-styles",
   "at": "2026-12-05T21:00:00Z",
   "type": "REELS",
-  "approved": false,
+  "approved": true,
   "media": [
    "social/ig/w5/reel-5-caption-styles.mp4"
   ],
@@ -264,7 +264,7 @@
   "id": "w5-story-styles",
   "at": "2026-12-05T21:00:00Z",
   "type": "STORY",
-  "approved": false,
+  "approved": true,
   "after": "w5-reel-styles",
   "media": [
    "social/ig/w5/reel-5-caption-styles.mp4"
@@ -274,7 +274,7 @@
   "id": "w5-story-privacy",
   "at": "2026-12-06T22:00:00Z",
   "type": "STORY",
-  "approved": false,
+  "approved": true,
   "media": [
    "social/ig/w5/story-faq-2.jpg"
   ]
@@ -283,7 +283,7 @@
   "id": "w5-story-watermark",
   "at": "2026-12-07T22:00:00Z",
   "type": "STORY",
-  "approved": false,
+  "approved": true,
   "media": [
    "social/ig/w5/story-faq-4.jpg"
   ]
