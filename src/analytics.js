@@ -17,8 +17,24 @@ export function track(name, data) {
 // page_view_app/video_loaded/export_start show where real visitors drop off (funnel).
 const MIRROR = /^(page_view_app|file_picked|video_loaded|transcribe_cancel|export_start|tool_used|transcribe_(empty|error|retry)|audio_decode_failed|js_error|feedback|export_(done|error|unsupported)|srt_download|fake_door_.*|lead_send_error)$/;
 let mirrored = 0;
+// Robots with a real browser inflated page_view_app (87 events vs 7 visitors). Since 2026-11-30 we skip
+// obvious automation and only mirror page_view_app after the first human interaction.
+const BOT = /bot|crawl|spider|slurp|headless|lighthouse|preview|python|curl|wget|phantom|puppeteer|playwright/i;
+const isBot = () => { try { return navigator.webdriver === true || BOT.test(navigator.userAgent || ''); } catch { return false; } };
+let human = false; const waiting = [];
+function onHuman() {
+  if (human) return; human = true;
+  ['pointerdown', 'keydown', 'touchstart', 'scroll', 'wheel'].forEach((e) => removeEventListener(e, onHuman, true));
+  while (waiting.length) send(...waiting.shift());
+}
+if (typeof addEventListener === 'function') ['pointerdown', 'keydown', 'touchstart', 'scroll', 'wheel'].forEach((e) => addEventListener(e, onHuman, { capture: true, passive: true }));
 function mirror(name, payload) {
-  if (!CONFIG.LEADS_ENDPOINT || !MIRROR.test(name) || mirrored++ > 30) return;
+  if (!CONFIG.LEADS_ENDPOINT || !MIRROR.test(name) || isBot()) return;
+  if (name === 'page_view_app' && !human) { waiting.push([name, payload]); return; }
+  send(name, payload);
+}
+function send(name, payload) {
+  if (mirrored++ > 30) return;
   const loc = location.hostname;
   if (/localhost|127\.0\.0\.1/.test(loc) || new URLSearchParams(location.search).has('e2e')) return;
   try {
