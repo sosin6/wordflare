@@ -292,7 +292,7 @@
     "id": "w6-reel-2am",
     "at": "2026-12-08T21:00:00Z",
     "type": "REELS",
-    "approved": false,
+    "approved": true,
     "media": [
       "social/ig/w6/reel-2am-captions.mp4"
     ],
@@ -305,7 +305,7 @@
     "id": "w6-story-2am",
     "at": "2026-12-08T21:00:00Z",
     "type": "STORY",
-    "approved": false,
+    "approved": true,
     "after": "w6-reel-2am",
     "media": [
       "social/ig/w6/reel-2am-captions.mp4"
@@ -315,7 +315,7 @@
     "id": "w6-carousel-checklist",
     "at": "2026-12-09T21:00:00Z",
     "type": "CAROUSEL",
-    "approved": false,
+    "approved": true,
     "media": [
       "social/ig/w6/carousel-g-1.jpg",
       "social/ig/w6/carousel-g-2.jpg",
@@ -331,7 +331,7 @@
     "id": "w6-story-checklist",
     "at": "2026-12-09T21:00:00Z",
     "type": "STORY",
-    "approved": false,
+    "approved": true,
     "after": "w6-carousel-checklist",
     "media": [
       "social/ig/w6/story-carousel-g-1.jpg"
@@ -341,7 +341,7 @@
     "id": "w6-reel-build",
     "at": "2026-12-10T21:00:00Z",
     "type": "REELS",
-    "approved": false,
+    "approved": true,
     "media": [
       "social/ig/w6/reel-build-in-public.mp4"
     ],
@@ -354,7 +354,7 @@
     "id": "w6-story-build",
     "at": "2026-12-10T21:00:00Z",
     "type": "STORY",
-    "approved": false,
+    "approved": true,
     "after": "w6-reel-build",
     "media": [
       "social/ig/w6/reel-build-in-public.mp4"
@@ -364,7 +364,7 @@
     "id": "w6-carousel-languages",
     "at": "2026-12-11T21:00:00Z",
     "type": "CAROUSEL",
-    "approved": false,
+    "approved": true,
     "media": [
       "social/ig/w6/carousel-h-1.jpg",
       "social/ig/w6/carousel-h-2.jpg",
@@ -379,7 +379,7 @@
     "id": "w6-story-languages",
     "at": "2026-12-11T21:00:00Z",
     "type": "STORY",
-    "approved": false,
+    "approved": true,
     "after": "w6-carousel-languages",
     "media": [
       "social/ig/w6/story-carousel-h-1.jpg"
@@ -389,7 +389,7 @@
     "id": "w6-reel-demo",
     "at": "2026-12-12T21:00:00Z",
     "type": "REELS",
-    "approved": false,
+    "approved": true,
     "media": [
       "social/ig/w6/reel-app-demo.mp4"
     ],
@@ -402,7 +402,7 @@
     "id": "w6-story-demo",
     "at": "2026-12-12T21:00:00Z",
     "type": "STORY",
-    "approved": false,
+    "approved": true,
     "after": "w6-reel-demo",
     "media": [
       "social/ig/w6/reel-app-demo.mp4"
@@ -412,7 +412,7 @@
     "id": "w6-story-faq-files",
     "at": "2026-12-13T22:00:00Z",
     "type": "STORY",
-    "approved": false,
+    "approved": true,
     "media": [
       "social/ig/w6/story-faq-5.jpg"
     ]
@@ -421,7 +421,7 @@
     "id": "w6-story-soon-pro",
     "at": "2026-12-14T22:00:00Z",
     "type": "STORY",
-    "approved": false,
+    "approved": true,
     "media": [
       "social/ig/w6/story-soon-2.jpg"
     ]
