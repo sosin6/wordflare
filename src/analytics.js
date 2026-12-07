@@ -15,7 +15,7 @@ export function track(name, data) {
 // Important events are also stored in our own Google Sheet (Umami's free plan has no API),
 // so the automated reports can read them. Only product events, never emails or video content.
 // page_view_app/video_loaded/export_start show where real visitors drop off (funnel).
-const MIRROR = /^(page_view_app|file_picked|video_loaded|transcribe_cancel|export_start|tool_used|transcribe_(empty|error|retry)|audio_decode_failed|js_error|feedback|export_(done|error|unsupported)|srt_download|fake_door_.*|lead_send_error)$/;
+const MIRROR = /^(page_view_app|file_picked|sample_picked|video_loaded|transcribe_cancel|export_start|tool_used|transcribe_(empty|error|retry)|audio_decode_failed|js_error|feedback|export_(done|error|unsupported)|srt_download|fake_door_.*|lead_send_error)$/;
 let mirrored = 0;
 // Robots with a real browser inflated page_view_app (87 events vs 7 visitors). Since 2026-11-30 we skip
 // obvious automation and only mirror page_view_app after the first human interaction.

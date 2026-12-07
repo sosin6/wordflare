@@ -73,7 +73,10 @@ h1, .headline { font-size: clamp(2rem, 6.4vw, 3.7rem); line-height: 1.06; letter
 .app { text-align: left; background: linear-gradient(180deg, var(--surface) 0%, var(--bg-2) 100%); border: 1px solid var(--line); border-radius: 24px; padding: 16px; box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .7), 0 0 0 1px rgba(255, 212, 59, .04) inset; max-width: 1040px; margin: 0 auto; }
 .drop, .drop-row, .busy, .editor { display: none; }
 .app[data-state="idle"] .drop { display: flex; }
-.app[data-state="idle"] .drop-row { display: flex; }
+.app[data-state="idle"] .sample-btn { margin-top: 10px; background: none; border: 0; color: var(--yellow); font: inherit; font-weight: 700; font-size: .95rem; cursor: pointer; padding: 8px 10px; border-radius: 10px; text-decoration: underline; text-underline-offset: 3px; }
+.sample-btn:hover { background: rgba(255, 212, 59, .08); }
+.sample-btn:disabled { opacity: .6; cursor: progress; }
+.drop-row { display: flex; }
 .app[data-state="busy"] .busy { display: flex; }
 .app[data-state="editor"] .editor { display: grid; }
 

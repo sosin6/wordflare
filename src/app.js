@@ -70,6 +70,23 @@ fileInput.addEventListener('change', () => { handleFiles([...fileInput.files]); 
 ['dragleave', 'drop'].forEach((ev) => drop.addEventListener(ev, (e) => { e.preventDefault(); drop.classList.remove('is-over'); }));
 drop.addEventListener('drop', (e) => handleFiles([...e.dataTransfer.files]));
 
+// Sample video (AI-generated presenter, English) for visitors without a clip at hand.
+$('sampleBtn').addEventListener('click', async (e) => {
+  e.stopPropagation();
+  hideError();
+  const btn = e.currentTarget; btn.disabled = true;
+  try {
+    const res = await fetch('/sample/wordflare-sample.mp4');
+    if (!res.ok) throw new Error(`sample ${res.status}`);
+    const file = new File([await res.blob()], 'wordflare-sample.mp4', { type: 'video/mp4' });
+    track('sample_picked', {});
+    start(file, 'english');
+  } catch (err) {
+    reportError('sample_load', err);
+    showError(t.errors.decode);
+  } finally { btn.disabled = false; }
+});
+
 function handleFiles(files) {
   hideError();
   const vids = files.filter((f) => f.type.startsWith('video/') || /\.(mp4|mov|m4v|webm|mkv)$/i.test(f.name));
