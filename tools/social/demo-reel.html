@@ -1,0 +1,48 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Overlay layers for the "real app demo" Reel (w6). Rendered by tools/social/render-demo-reel.mjs.
+     Each <section> is a transparent 1080x1920 PNG. "frame-*" layers cover everything except the phone screen hole. -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:transparent;font-family:Inter,sans-serif;color:#fff}
+section{width:1080px;height:1920px;position:relative;overflow:hidden}
+.frame{background:transparent}
+.bg{position:absolute;inset:0;background:radial-gradient(1300px 1000px at 20% 0%,#3a2a6b 0%,#2a1f4d 38%,#0d0b16 100%);
+  -webkit-mask:linear-gradient(#000 0 0),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1920'><rect x='212' y='372' width='656' height='1420' rx='54' fill='black'/></svg>");
+  -webkit-mask-composite:xor;mask-composite:exclude}
+.bezel{position:absolute;left:198px;top:358px;width:684px;height:1448px;border-radius:66px;border:14px solid #0d0b16;box-shadow:0 0 0 3px #4b3d82,0 30px 80px rgba(0,0,0,.6)}
+.head{position:absolute;left:60px;right:60px;top:70px;text-align:center}
+.step{display:inline-flex;align-items:center;gap:18px;font-weight:800;font-size:38px;color:#b9aee0;letter-spacing:1px;text-transform:uppercase}
+.step b{display:inline-grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#FFD43B;color:#0d0b16;font-size:34px}
+h1{font-family:'Inter Display',Inter;font-weight:900;font-size:96px;line-height:1.02;letter-spacing:-2px;margin-top:22px}
+mark{background:#FFD43B;color:#0d0b16;padding:0 16px;border-radius:16px}
+.ai{position:absolute;left:44px;top:200px;font-weight:600;font-size:30px;padding:10px 20px;border-radius:14px;background:rgba(20,16,36,.62);color:#fff}
+.tag{position:absolute;left:50%;top:120px;transform:translateX(-50%);display:flex;align-items:center;gap:16px;
+  background:#FFD43B;color:#0d0b16;font-weight:900;font-size:46px;padding:16px 34px;border-radius:22px;text-transform:uppercase;letter-spacing:.5px;white-space:nowrap}
+.ai2{position:absolute;left:0;right:0;top:1832px;text-align:center;font-weight:600;font-size:28px;color:#8f84b8}
+.end{background:radial-gradient(1300px 1000px at 20% 0%,#3a2a6b 0%,#2a1f4d 38%,#0d0b16 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.end svg{width:220px;height:220px}
+.end .url{font-family:'Inter Display',Inter;font-weight:900;font-size:110px;letter-spacing:-2px;margin-top:40px}
+.end .url span{color:#FFD43B}
+.end .pill{margin-top:34px;background:#FFD43B;color:#0d0b16;font-weight:900;font-size:44px;padding:14px 34px;border-radius:20px;text-transform:uppercase}
+.end ul{list-style:none;margin-top:70px;display:flex;flex-direction:column;gap:26px;align-items:center}
+.end li{font-size:48px;font-weight:700;display:flex;gap:18px;align-items:center}
+.end li i{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#7CF29A;color:#0d0b16;font-style:normal;font-weight:900;font-size:32px}
+</style></head><body>
+<template id="logo"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#1b1533"/><g transform="rotate(-6 32 33)"><rect x="9" y="19" width="46" height="28" rx="7" fill="#FFD43B"/><polyline points="17,26 23.5,40 32,28.5 40.5,40 47,26" fill="none" stroke="#0d0b16" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M51 6c1 5 2.2 6.2 7 7c-4.8.8-6 2-7 7c-1-5-2.2-6.2-7-7c4.8-.8 6-2 7-7z" fill="#FF5C8A"/></svg></template>
+
+<section id="frame-hook" class="frame"><div class="bg"></div><div class="bezel"></div>
+  <div class="head"><h1>Stop typing<br><mark>captions.</mark></h1></div></section>
+<section id="frame-1" class="frame"><div class="bg"></div><div class="bezel"></div><div class="ai2">AI-generated presenter · real Wordflare screen</div>
+  <div class="head"><div class="step"><b>1</b>Drop your video</div><h1>No sign-up.<br>No <mark>upload.</mark></h1></div></section>
+<section id="frame-2" class="frame"><div class="bg"></div><div class="bezel"></div><div class="ai2">AI-generated presenter · real Wordflare screen</div>
+  <div class="head"><div class="step"><b>2</b>Pick a style</div><h1>AI writes it<br><mark>word by word.</mark></h1></div></section>
+<section id="frame-3" class="frame"><div class="bg"></div><div class="bezel"></div><div class="ai2">AI-generated presenter · real Wordflare screen</div>
+  <div class="head"><div class="step"><b>3</b>Export</div><h1>Ready to<br><mark>post.</mark></h1></div></section>
+<section id="result" class="frame"><div class="tag">The result</div><div class="ai">AI-generated presenter</div></section>
+<section id="ailabel" class="frame"><div class="ai">AI-generated presenter</div></section>
+<section id="endcard" class="end"><div class="lg"></div>
+  <div class="url">wordflare<span>.app</span></div><div class="pill">Link in bio</div>
+  <ul><li><i>✓</i>Free</li><li><i>✓</i>No sign-up</li><li><i>✓</i>Any language</li></ul></section>
+<script>document.querySelectorAll('.lg').forEach(e=>e.innerHTML=document.getElementById('logo').innerHTML)</script>
+</body></html>

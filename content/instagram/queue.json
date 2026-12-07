@@ -1,291 +1,429 @@
 [
- {
-  "id": "w3-reel-sound",
-  "at": "2026-11-20T21:00:00Z",
-  "type": "REELS",
-  "approved": true,
-  "media": [
-   "social/ig/w3/reel-sound.mp4"
-  ],
-  "caption": "Most people watch Reels with the sound OFF 🔇\n\nNo captions = they scroll past before you say a word.\n\nAdd animated captions free, right in your browser 👉 wordflare.app (link in bio)\n\n#captions #reelstips #contentcreator #videoediting #subtitles",
-  "music": "trending"
- },
- {
-  "id": "w3-story-sound",
-  "at": "2026-11-20T21:00:00Z",
-  "type": "STORY",
-  "approved": true,
-  "after": "w3-reel-sound",
-  "media": [
-   "social/ig/w3/reel-sound.mp4"
-  ]
- },
- {
-  "id": "w3-carousel-details",
-  "at": "2026-11-24T21:00:00Z",
-  "type": "CAROUSEL",
-  "approved": true,
-  "media": [
-   "social/ig/w3/carousel-d-1.jpg",
-   "social/ig/w3/carousel-d-2.jpg",
-   "social/ig/w3/carousel-d-3.jpg",
-   "social/ig/w3/carousel-d-4.jpg",
-   "social/ig/w3/carousel-d-5.jpg",
-   "social/ig/w3/carousel-d-6.jpg",
-   "social/ig/w3/carousel-d-7.jpg"
-  ],
-  "caption": "5 tiny caption details that make your videos look pro ✨\n\n1. One highlight per line\n2. Captions from the first word\n3. Fix names by hand\n4. Same style every video\n5. Check it on a phone\n\nSave this for your next edit 📌\nFree animated captions: wordflare.app (link in bio)\n\n#captions #reelstips #contentcreator #videoediting #subtitles"
- },
- {
-  "id": "w3-story-details",
-  "at": "2026-11-24T21:00:00Z",
-  "type": "STORY",
-  "approved": true,
-  "after": "w3-carousel-details",
-  "media": [
-   "social/ig/w3/story-carousel-d-4.jpg"
-  ]
- },
- {
-  "id": "w3-reel-steps",
-  "at": "2026-11-25T21:00:00Z",
-  "type": "REELS",
-  "approved": true,
-  "media": [
-   "social/ig/w3/reel-how.mp4"
-  ],
-  "caption": "Captions in 3 steps ✨\n\n1. Drop your video\n2. AI writes the captions (in your browser, nothing is uploaded)\n3. Pick a style and export\n\nFree, no sign-up: wordflare.app (link in bio)\n\n#captions #reelstips #contentcreator #videoediting #subtitles",
-  "music": "trending"
- },
- {
-  "id": "w3-story-steps",
-  "at": "2026-11-25T21:00:00Z",
-  "type": "STORY",
-  "approved": true,
-  "after": "w3-reel-steps",
-  "media": [
-   "social/ig/w3/reel-how.mp4"
-  ]
- },
- {
-  "id": "w3-carousel-styles",
-  "at": "2026-11-26T21:00:00Z",
-  "type": "CAROUSEL",
-  "approved": true,
-  "media": [
-   "social/ig/w3/carousel-c-1.jpg",
-   "social/ig/w3/carousel-c-2.jpg",
-   "social/ig/w3/carousel-c-3.jpg",
-   "social/ig/w3/carousel-c-4.jpg",
-   "social/ig/w3/carousel-c-5.jpg",
-   "social/ig/w3/carousel-c-6.jpg",
-   "social/ig/w3/carousel-c-7.jpg"
-  ],
-  "caption": "Which caption style fits your video? 👇\n\nPop: talking-head Reels\nBox: bright or busy backgrounds\nKaraoke: podcast clips and storytelling\nClean: tutorials and business\nNeon: gaming and night shots\n\nComment the style you'd pick 💬\nTry all 5 free at wordflare.app (link in bio)\n\n#captions #reelstips #contentcreator #videoediting #subtitles"
- },
- {
-  "id": "w3-story-styles",
-  "at": "2026-11-26T21:00:00Z",
-  "type": "STORY",
-  "approved": true,
-  "after": "w3-carousel-styles",
-  "media": [
-   "social/ig/w3/story-carousel-c-1.jpg"
-  ]
- },
- {
-  "id": "w4-story-soon",
-  "at": "2026-11-26T22:00:00Z",
-  "type": "STORY",
-  "approved": true,
-  "media": [
-   "social/ig/w4/story-soon-1.jpg"
-  ]
- },
- {
-  "id": "w3-reel-mistakes",
-  "at": "2026-11-27T21:00:00Z",
-  "type": "REELS",
-  "approved": true,
-  "media": [
-   "social/ig/w3/reel-mistakes.mp4"
-  ],
-  "caption": "3 caption mistakes that make people scroll 👀\n\nWhich one are you making? Tell me below 👇\n\nFix them free at wordflare.app (link in bio)\n\n#captions #reelstips #contentcreator #videoediting #subtitles",
-  "music": "trending"
- },
- {
-  "id": "w3-story-mistakes",
-  "at": "2026-11-27T21:00:00Z",
-  "type": "STORY",
-  "approved": true,
-  "after": "w3-reel-mistakes",
-  "media": [
-   "social/ig/w3/reel-mistakes.mp4"
-  ]
- },
- {
-  "id": "w4-story-tips2",
-  "at": "2026-11-28T22:00:00Z",
-  "type": "STORY",
-  "approved": true,
-  "media": [
-   "social/ig/w4/story-tips-2.jpg"
-  ]
- },
- {
-  "id": "w4-story-faq-free",
-  "at": "2026-11-29T22:00:00Z",
-  "type": "STORY",
-  "approved": true,
-  "media": [
-   "social/ig/w4/story-faq-1.jpg"
-  ]
- },
- {
-  "id": "w4-story-faq-langs",
-  "at": "2026-11-30T22:00:00Z",
-  "type": "STORY",
-  "approved": true,
-  "media": [
-   "social/ig/w4/story-faq-3.jpg"
-  ]
- },
- {
-  "id": "w5-reel-before-after",
-  "at": "2026-12-01T21:00:00Z",
-  "type": "REELS",
-  "approved": true,
-  "media": [
-   "social/ig/w5/reel-before-after.mp4"
-  ],
-  "caption": "Most people watch with the sound off. No captions? They keep scrolling. 👀\n\nSame video, before and after: word-by-word animated captions in any language, made free in your browser. No sign-up, and your video never leaves your device.\n\nTry it at wordflare.app (link in bio) ✨\n\n#captions #reels #contentcreator #videoediting #subtitles #reelstips",
-  "music": "trending",
-  "video_volume": 100,
-  "music_volume": 25
- },
- {
-  "id": "w5-story-before-after",
-  "at": "2026-12-01T21:00:00Z",
-  "type": "STORY",
-  "approved": true,
-  "after": "w5-reel-before-after",
-  "media": [
-   "social/ig/w5/reel-before-after.mp4"
-  ]
- },
- {
-  "id": "w5-carousel-hooks",
-  "at": "2026-12-02T21:00:00Z",
-  "type": "CAROUSEL",
-  "approved": true,
-  "media": [
-   "social/ig/w5/carousel-e-1.jpg",
-   "social/ig/w5/carousel-e-2.jpg",
-   "social/ig/w5/carousel-e-3.jpg",
-   "social/ig/w5/carousel-e-4.jpg",
-   "social/ig/w5/carousel-e-5.jpg",
-   "social/ig/w5/carousel-e-6.jpg",
-   "social/ig/w5/carousel-e-7.jpg"
-  ],
-  "caption": "Your first 3 words decide if people stay. 👀\n\n5 caption rules for hooks that work on mute:\n1. Caption from frame one\n2. Color the hook word\n3. Ask, don't tell\n4. 3 words per line, max\n5. Show the payoff early\n\nSave this for your next Reel 📌\nFree animated captions at wordflare.app (link in bio)\n\n#reelstips #contentcreator #captions #hooks #videoediting #instagramtips"
- },
- {
-  "id": "w5-story-hooks",
-  "at": "2026-12-02T21:00:00Z",
-  "type": "STORY",
-  "approved": true,
-  "after": "w5-carousel-hooks",
-  "media": [
-   "social/ig/w5/story-carousel-e-1.jpg"
-  ]
- },
- {
-  "id": "w5-reel-languages",
-  "at": "2026-12-03T21:00:00Z",
-  "type": "REELS",
-  "approved": true,
-  "media": [
-   "social/ig/w5/reel-any-language.mp4"
-  ],
-  "caption": "Same message, 3 languages, captions in every one. 🌍\n\nEnglish, Spanish, Portuguese and 13 more: Wordflare writes word-by-word captions in the language you speak. Free, in your browser, no sign-up.\n\nTry it at wordflare.app (link in bio)\n\n#captions #subtitles #reels #contentcreator #multilingual #videoediting",
-  "music": "trending",
-  "video_volume": 100,
-  "music_volume": 25
- },
- {
-  "id": "w5-story-languages",
-  "at": "2026-12-03T21:00:00Z",
-  "type": "STORY",
-  "approved": true,
-  "after": "w5-reel-languages",
-  "media": [
-   "social/ig/w5/reel-any-language.mp4"
-  ]
- },
- {
-  "id": "w5-carousel-srt",
-  "at": "2026-12-04T21:00:00Z",
-  "type": "CAROUSEL",
-  "approved": true,
-  "media": [
-   "social/ig/w5/carousel-f-1.jpg",
-   "social/ig/w5/carousel-f-2.jpg",
-   "social/ig/w5/carousel-f-3.jpg",
-   "social/ig/w5/carousel-f-4.jpg",
-   "social/ig/w5/carousel-f-5.jpg",
-   "social/ig/w5/carousel-f-6.jpg"
-  ],
-  "caption": "Burned-in captions or an SRT file? They're not the same 👇\n\nBurned-in: part of the video, always visible, animated. Best for Reels, TikTok, Shorts and Stories.\nSRT: a subtitle file viewers can turn on or off. Best for YouTube and courses.\n\nWordflare gives you both from the same captions, free and in your browser.\n\nwordflare.app (link in bio)\n\n#captions #subtitles #srt #youtubetips #contentcreator #videoediting"
- },
- {
-  "id": "w5-story-srt",
-  "at": "2026-12-04T21:00:00Z",
-  "type": "STORY",
-  "approved": true,
-  "after": "w5-carousel-srt",
-  "media": [
-   "social/ig/w5/story-carousel-f-1.jpg"
-  ]
- },
- {
-  "id": "w5-reel-styles",
-  "at": "2026-12-05T21:00:00Z",
-  "type": "REELS",
-  "approved": true,
-  "media": [
-   "social/ig/w5/reel-5-caption-styles.mp4"
-  ],
-  "caption": "5 caption styles, 5 colors, one click. 🎨\n\nPop, Box, Karaoke, Clean or Neon: animated word-by-word captions for your Reels, free and right in your browser, in about 30 seconds. No sign-up.\n\nTry it at wordflare.app (link in bio) ✨\n\n#captions #reels #contentcreator #videoediting #subtitles #reelstips",
-  "music": "trending",
-  "video_volume": 100,
-  "music_volume": 25
- },
- {
-  "id": "w5-story-styles",
-  "at": "2026-12-05T21:00:00Z",
-  "type": "STORY",
-  "approved": true,
-  "after": "w5-reel-styles",
-  "media": [
-   "social/ig/w5/reel-5-caption-styles.mp4"
-  ]
- },
- {
-  "id": "w5-story-privacy",
-  "at": "2026-12-06T22:00:00Z",
-  "type": "STORY",
-  "approved": true,
-  "media": [
-   "social/ig/w5/story-faq-2.jpg"
-  ]
- },
- {
-  "id": "w5-story-watermark",
-  "at": "2026-12-07T22:00:00Z",
-  "type": "STORY",
-  "approved": true,
-  "media": [
-   "social/ig/w5/story-faq-4.jpg"
-  ]
- }
+  {
+    "id": "w3-reel-sound",
+    "at": "2026-11-20T21:00:00Z",
+    "type": "REELS",
+    "approved": true,
+    "media": [
+      "social/ig/w3/reel-sound.mp4"
+    ],
+    "caption": "Most people watch Reels with the sound OFF 🔇\n\nNo captions = they scroll past before you say a word.\n\nAdd animated captions free, right in your browser 👉 wordflare.app (link in bio)\n\n#captions #reelstips #contentcreator #videoediting #subtitles",
+    "music": "trending"
+  },
+  {
+    "id": "w3-story-sound",
+    "at": "2026-11-20T21:00:00Z",
+    "type": "STORY",
+    "approved": true,
+    "after": "w3-reel-sound",
+    "media": [
+      "social/ig/w3/reel-sound.mp4"
+    ]
+  },
+  {
+    "id": "w3-carousel-details",
+    "at": "2026-11-24T21:00:00Z",
+    "type": "CAROUSEL",
+    "approved": true,
+    "media": [
+      "social/ig/w3/carousel-d-1.jpg",
+      "social/ig/w3/carousel-d-2.jpg",
+      "social/ig/w3/carousel-d-3.jpg",
+      "social/ig/w3/carousel-d-4.jpg",
+      "social/ig/w3/carousel-d-5.jpg",
+      "social/ig/w3/carousel-d-6.jpg",
+      "social/ig/w3/carousel-d-7.jpg"
+    ],
+    "caption": "5 tiny caption details that make your videos look pro ✨\n\n1. One highlight per line\n2. Captions from the first word\n3. Fix names by hand\n4. Same style every video\n5. Check it on a phone\n\nSave this for your next edit 📌\nFree animated captions: wordflare.app (link in bio)\n\n#captions #reelstips #contentcreator #videoediting #subtitles"
+  },
+  {
+    "id": "w3-story-details",
+    "at": "2026-11-24T21:00:00Z",
+    "type": "STORY",
+    "approved": true,
+    "after": "w3-carousel-details",
+    "media": [
+      "social/ig/w3/story-carousel-d-4.jpg"
+    ]
+  },
+  {
+    "id": "w3-reel-steps",
+    "at": "2026-11-25T21:00:00Z",
+    "type": "REELS",
+    "approved": true,
+    "media": [
+      "social/ig/w3/reel-how.mp4"
+    ],
+    "caption": "Captions in 3 steps ✨\n\n1. Drop your video\n2. AI writes the captions (in your browser, nothing is uploaded)\n3. Pick a style and export\n\nFree, no sign-up: wordflare.app (link in bio)\n\n#captions #reelstips #contentcreator #videoediting #subtitles",
+    "music": "trending"
+  },
+  {
+    "id": "w3-story-steps",
+    "at": "2026-11-25T21:00:00Z",
+    "type": "STORY",
+    "approved": true,
+    "after": "w3-reel-steps",
+    "media": [
+      "social/ig/w3/reel-how.mp4"
+    ]
+  },
+  {
+    "id": "w3-carousel-styles",
+    "at": "2026-11-26T21:00:00Z",
+    "type": "CAROUSEL",
+    "approved": true,
+    "media": [
+      "social/ig/w3/carousel-c-1.jpg",
+      "social/ig/w3/carousel-c-2.jpg",
+      "social/ig/w3/carousel-c-3.jpg",
+      "social/ig/w3/carousel-c-4.jpg",
+      "social/ig/w3/carousel-c-5.jpg",
+      "social/ig/w3/carousel-c-6.jpg",
+      "social/ig/w3/carousel-c-7.jpg"
+    ],
+    "caption": "Which caption style fits your video? 👇\n\nPop: talking-head Reels\nBox: bright or busy backgrounds\nKaraoke: podcast clips and storytelling\nClean: tutorials and business\nNeon: gaming and night shots\n\nComment the style you'd pick 💬\nTry all 5 free at wordflare.app (link in bio)\n\n#captions #reelstips #contentcreator #videoediting #subtitles"
+  },
+  {
+    "id": "w3-story-styles",
+    "at": "2026-11-26T21:00:00Z",
+    "type": "STORY",
+    "approved": true,
+    "after": "w3-carousel-styles",
+    "media": [
+      "social/ig/w3/story-carousel-c-1.jpg"
+    ]
+  },
+  {
+    "id": "w4-story-soon",
+    "at": "2026-11-26T22:00:00Z",
+    "type": "STORY",
+    "approved": true,
+    "media": [
+      "social/ig/w4/story-soon-1.jpg"
+    ]
+  },
+  {
+    "id": "w3-reel-mistakes",
+    "at": "2026-11-27T21:00:00Z",
+    "type": "REELS",
+    "approved": true,
+    "media": [
+      "social/ig/w3/reel-mistakes.mp4"
+    ],
+    "caption": "3 caption mistakes that make people scroll 👀\n\nWhich one are you making? Tell me below 👇\n\nFix them free at wordflare.app (link in bio)\n\n#captions #reelstips #contentcreator #videoediting #subtitles",
+    "music": "trending"
+  },
+  {
+    "id": "w3-story-mistakes",
+    "at": "2026-11-27T21:00:00Z",
+    "type": "STORY",
+    "approved": true,
+    "after": "w3-reel-mistakes",
+    "media": [
+      "social/ig/w3/reel-mistakes.mp4"
+    ]
+  },
+  {
+    "id": "w4-story-tips2",
+    "at": "2026-11-28T22:00:00Z",
+    "type": "STORY",
+    "approved": true,
+    "media": [
+      "social/ig/w4/story-tips-2.jpg"
+    ]
+  },
+  {
+    "id": "w4-story-faq-free",
+    "at": "2026-11-29T22:00:00Z",
+    "type": "STORY",
+    "approved": true,
+    "media": [
+      "social/ig/w4/story-faq-1.jpg"
+    ]
+  },
+  {
+    "id": "w4-story-faq-langs",
+    "at": "2026-11-30T22:00:00Z",
+    "type": "STORY",
+    "approved": true,
+    "media": [
+      "social/ig/w4/story-faq-3.jpg"
+    ]
+  },
+  {
+    "id": "w5-reel-before-after",
+    "at": "2026-12-01T21:00:00Z",
+    "type": "REELS",
+    "approved": true,
+    "media": [
+      "social/ig/w5/reel-before-after.mp4"
+    ],
+    "caption": "Most people watch with the sound off. No captions? They keep scrolling. 👀\n\nSame video, before and after: word-by-word animated captions in any language, made free in your browser. No sign-up, and your video never leaves your device.\n\nTry it at wordflare.app (link in bio) ✨\n\n#captions #reels #contentcreator #videoediting #subtitles #reelstips",
+    "music": "trending",
+    "video_volume": 100,
+    "music_volume": 25
+  },
+  {
+    "id": "w5-story-before-after",
+    "at": "2026-12-01T21:00:00Z",
+    "type": "STORY",
+    "approved": true,
+    "after": "w5-reel-before-after",
+    "media": [
+      "social/ig/w5/reel-before-after.mp4"
+    ]
+  },
+  {
+    "id": "w5-carousel-hooks",
+    "at": "2026-12-02T21:00:00Z",
+    "type": "CAROUSEL",
+    "approved": true,
+    "media": [
+      "social/ig/w5/carousel-e-1.jpg",
+      "social/ig/w5/carousel-e-2.jpg",
+      "social/ig/w5/carousel-e-3.jpg",
+      "social/ig/w5/carousel-e-4.jpg",
+      "social/ig/w5/carousel-e-5.jpg",
+      "social/ig/w5/carousel-e-6.jpg",
+      "social/ig/w5/carousel-e-7.jpg"
+    ],
+    "caption": "Your first 3 words decide if people stay. 👀\n\n5 caption rules for hooks that work on mute:\n1. Caption from frame one\n2. Color the hook word\n3. Ask, don't tell\n4. 3 words per line, max\n5. Show the payoff early\n\nSave this for your next Reel 📌\nFree animated captions at wordflare.app (link in bio)\n\n#reelstips #contentcreator #captions #hooks #videoediting #instagramtips"
+  },
+  {
+    "id": "w5-story-hooks",
+    "at": "2026-12-02T21:00:00Z",
+    "type": "STORY",
+    "approved": true,
+    "after": "w5-carousel-hooks",
+    "media": [
+      "social/ig/w5/story-carousel-e-1.jpg"
+    ]
+  },
+  {
+    "id": "w5-reel-languages",
+    "at": "2026-12-03T21:00:00Z",
+    "type": "REELS",
+    "approved": true,
+    "media": [
+      "social/ig/w5/reel-any-language.mp4"
+    ],
+    "caption": "Same message, 3 languages, captions in every one. 🌍\n\nEnglish, Spanish, Portuguese and 13 more: Wordflare writes word-by-word captions in the language you speak. Free, in your browser, no sign-up.\n\nTry it at wordflare.app (link in bio)\n\n#captions #subtitles #reels #contentcreator #multilingual #videoediting",
+    "music": "trending",
+    "video_volume": 100,
+    "music_volume": 25
+  },
+  {
+    "id": "w5-story-languages",
+    "at": "2026-12-03T21:00:00Z",
+    "type": "STORY",
+    "approved": true,
+    "after": "w5-reel-languages",
+    "media": [
+      "social/ig/w5/reel-any-language.mp4"
+    ]
+  },
+  {
+    "id": "w5-carousel-srt",
+    "at": "2026-12-04T21:00:00Z",
+    "type": "CAROUSEL",
+    "approved": true,
+    "media": [
+      "social/ig/w5/carousel-f-1.jpg",
+      "social/ig/w5/carousel-f-2.jpg",
+      "social/ig/w5/carousel-f-3.jpg",
+      "social/ig/w5/carousel-f-4.jpg",
+      "social/ig/w5/carousel-f-5.jpg",
+      "social/ig/w5/carousel-f-6.jpg"
+    ],
+    "caption": "Burned-in captions or an SRT file? They're not the same 👇\n\nBurned-in: part of the video, always visible, animated. Best for Reels, TikTok, Shorts and Stories.\nSRT: a subtitle file viewers can turn on or off. Best for YouTube and courses.\n\nWordflare gives you both from the same captions, free and in your browser.\n\nwordflare.app (link in bio)\n\n#captions #subtitles #srt #youtubetips #contentcreator #videoediting"
+  },
+  {
+    "id": "w5-story-srt",
+    "at": "2026-12-04T21:00:00Z",
+    "type": "STORY",
+    "approved": true,
+    "after": "w5-carousel-srt",
+    "media": [
+      "social/ig/w5/story-carousel-f-1.jpg"
+    ]
+  },
+  {
+    "id": "w5-reel-styles",
+    "at": "2026-12-05T21:00:00Z",
+    "type": "REELS",
+    "approved": true,
+    "media": [
+      "social/ig/w5/reel-5-caption-styles.mp4"
+    ],
+    "caption": "5 caption styles, 5 colors, one click. 🎨\n\nPop, Box, Karaoke, Clean or Neon: animated word-by-word captions for your Reels, free and right in your browser, in about 30 seconds. No sign-up.\n\nTry it at wordflare.app (link in bio) ✨\n\n#captions #reels #contentcreator #videoediting #subtitles #reelstips",
+    "music": "trending",
+    "video_volume": 100,
+    "music_volume": 25
+  },
+  {
+    "id": "w5-story-styles",
+    "at": "2026-12-05T21:00:00Z",
+    "type": "STORY",
+    "approved": true,
+    "after": "w5-reel-styles",
+    "media": [
+      "social/ig/w5/reel-5-caption-styles.mp4"
+    ]
+  },
+  {
+    "id": "w5-story-privacy",
+    "at": "2026-12-06T22:00:00Z",
+    "type": "STORY",
+    "approved": true,
+    "media": [
+      "social/ig/w5/story-faq-2.jpg"
+    ]
+  },
+  {
+    "id": "w5-story-watermark",
+    "at": "2026-12-07T22:00:00Z",
+    "type": "STORY",
+    "approved": true,
+    "media": [
+      "social/ig/w5/story-faq-4.jpg"
+    ]
+  },
+  {
+    "id": "w6-reel-2am",
+    "at": "2026-12-08T21:00:00Z",
+    "type": "REELS",
+    "approved": false,
+    "media": [
+      "social/ig/w6/reel-2am-captions.mp4"
+    ],
+    "caption": "2 AM. Still typing captions by hand? 😮‍💨\n\nDrop your video, let AI write word-by-word captions, pick a style. Free, no sign-up, and your video never leaves your device.\n\nThen go to sleep. wordflare.app (link in bio)\n\n#captions #reels #contentcreator #videoediting #creatorlife #subtitles",
+    "music": "trending",
+    "video_volume": 100,
+    "music_volume": 60
+  },
+  {
+    "id": "w6-story-2am",
+    "at": "2026-12-08T21:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "after": "w6-reel-2am",
+    "media": [
+      "social/ig/w6/reel-2am-captions.mp4"
+    ]
+  },
+  {
+    "id": "w6-carousel-checklist",
+    "at": "2026-12-09T21:00:00Z",
+    "type": "CAROUSEL",
+    "approved": false,
+    "media": [
+      "social/ig/w6/carousel-g-1.jpg",
+      "social/ig/w6/carousel-g-2.jpg",
+      "social/ig/w6/carousel-g-3.jpg",
+      "social/ig/w6/carousel-g-4.jpg",
+      "social/ig/w6/carousel-g-5.jpg",
+      "social/ig/w6/carousel-g-6.jpg",
+      "social/ig/w6/carousel-g-7.jpg"
+    ],
+    "caption": "The 6-second check before you post a talking Reel ✅\n\n1. Hook on screen at 0.0 s\n2. Silences cut\n3. Each line readable in one glance\n4. Captions clear of the buttons\n5. Names spelled right\n6. One clear ask at the end\n\nSave this and run it on your next Reel 📌\nFree animated captions at wordflare.app (link in bio)\n\n#reelstips #contentcreator #captions #videoediting #instagramtips #talkinghead"
+  },
+  {
+    "id": "w6-story-checklist",
+    "at": "2026-12-09T21:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "after": "w6-carousel-checklist",
+    "media": [
+      "social/ig/w6/story-carousel-g-1.jpg"
+    ]
+  },
+  {
+    "id": "w6-reel-build",
+    "at": "2026-12-10T21:00:00Z",
+    "type": "REELS",
+    "approved": false,
+    "media": [
+      "social/ig/w6/reel-build-in-public.mp4"
+    ],
+    "caption": "We built a free caption tool for Reels and TikTok. Here's what's live after our first month 👇\n\n✅ Word-by-word captions\n✅ 5 caption styles\n✅ 16 spoken languages + auto-detect\n✅ Your video never leaves your device\n🔜 Wordflare Pro: coming soon\n\nTry it free at wordflare.app (link in bio)\n\n#buildinpublic #indiehacker #captions #reels #contentcreator #startup",
+    "music": "trending",
+    "video_volume": 100,
+    "music_volume": 25
+  },
+  {
+    "id": "w6-story-build",
+    "at": "2026-12-10T21:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "after": "w6-reel-build",
+    "media": [
+      "social/ig/w6/reel-build-in-public.mp4"
+    ]
+  },
+  {
+    "id": "w6-carousel-languages",
+    "at": "2026-12-11T21:00:00Z",
+    "type": "CAROUSEL",
+    "approved": false,
+    "media": [
+      "social/ig/w6/carousel-h-1.jpg",
+      "social/ig/w6/carousel-h-2.jpg",
+      "social/ig/w6/carousel-h-3.jpg",
+      "social/ig/w6/carousel-h-4.jpg",
+      "social/ig/w6/carousel-h-5.jpg",
+      "social/ig/w6/carousel-h-6.jpg"
+    ],
+    "caption": "Not posting in English? Read this before you auto-caption 🌎\n\n1. Short clip? Pick the spoken language yourself\n2. Check slang, names and brands before exporting\n3. Mixing two languages? Choose the main one\n4. Translated captions: coming soon to Wordflare Pro\n\nWordflare understands 16 languages, free in your browser. wordflare.app (link in bio)\n\n#contentcreator #captions #subtitulos #legendas #reelstips #creadoresdecontenido"
+  },
+  {
+    "id": "w6-story-languages",
+    "at": "2026-12-11T21:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "after": "w6-carousel-languages",
+    "media": [
+      "social/ig/w6/story-carousel-h-1.jpg"
+    ]
+  },
+  {
+    "id": "w6-reel-demo",
+    "at": "2026-12-12T21:00:00Z",
+    "type": "REELS",
+    "approved": false,
+    "media": [
+      "social/ig/w6/reel-app-demo.mp4"
+    ],
+    "caption": "Stop typing captions. Here's the whole thing, start to finish 👇\n\n1. Drop your video\n2. AI writes the captions word by word, pick a style\n3. Export and post\n\nFree, no sign-up, and your video never leaves your device.\nwordflare.app (link in bio) ✨\n\n#captions #reels #contentcreator #videoediting #subtitles #reelstips",
+    "music": "trending",
+    "video_volume": 100,
+    "music_volume": 25
+  },
+  {
+    "id": "w6-story-demo",
+    "at": "2026-12-12T21:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "after": "w6-reel-demo",
+    "media": [
+      "social/ig/w6/reel-app-demo.mp4"
+    ]
+  },
+  {
+    "id": "w6-story-faq-files",
+    "at": "2026-12-13T22:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "media": [
+      "social/ig/w6/story-faq-5.jpg"
+    ]
+  },
+  {
+    "id": "w6-story-soon-pro",
+    "at": "2026-12-14T22:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "media": [
+      "social/ig/w6/story-soon-2.jpg"
+    ]
+  }
 ]
