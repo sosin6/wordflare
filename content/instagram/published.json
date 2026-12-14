@@ -217,5 +217,14 @@
     "permalink": "https://www.instagram.com/stories/wordflare.app/4050858147203309999",
     "feed": false,
     "published_at": "2026-12-12T23:58:13.794Z"
+  },
+  "w6-reel-demo": {
+    "music_tries": 1,
+    "music_error": "POST /17841466619458022/media: An unknown error has occurred. (code 1, OAuthException)"
+  },
+  "w6-story-faq-files": {
+    "last_error": "POST /17841466619458022/media: An unknown error has occurred. (code 1, OAuthException)",
+    "tries": 1,
+    "failed_at": "2026-12-14T04:58:24.704Z"
   }
 }
