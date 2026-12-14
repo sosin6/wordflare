@@ -219,12 +219,23 @@
     "published_at": "2026-12-12T23:58:13.794Z"
   },
   "w6-reel-demo": {
-    "music_tries": 1,
-    "music_error": "POST /17841466619458022/media: An unknown error has occurred. (code 1, OAuthException)"
+    "media_id": "17903067114393030",
+    "permalink": "https://www.instagram.com/reel/Dg7duMrp-4i/",
+    "audio_id": "634316708789696",
+    "song": "Global Genius - Remembering When (Instrumental)",
+    "feed": true,
+    "published_at": "2026-12-14T12:33:55.018Z"
   },
   "w6-story-faq-files": {
-    "last_error": "POST /17841466619458022/media: An unknown error has occurred. (code 1, OAuthException)",
-    "tries": 1,
-    "failed_at": "2026-12-14T04:58:24.704Z"
+    "media_id": "17894035236688199",
+    "permalink": "https://www.instagram.com/stories/wordflare.app/4051963635336845124",
+    "feed": false,
+    "published_at": "2026-12-14T12:33:55.018Z"
+  },
+  "w6-story-demo": {
+    "media_id": "17921233899484064",
+    "permalink": "https://www.instagram.com/stories/wordflare.app/4051963346602505092",
+    "feed": false,
+    "published_at": "2026-12-14T12:33:55.018Z"
   }
 }
