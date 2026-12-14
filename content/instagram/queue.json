@@ -430,7 +430,7 @@
     "id": "w7-reel-sample",
     "at": "2026-12-15T21:00:00Z",
     "type": "REELS",
-    "approved": false,
+    "approved": true,
     "media": [
       "social/ig/w7/reel-try-a-sample.mp4"
     ],
@@ -443,7 +443,7 @@
     "id": "w7-story-sample",
     "at": "2026-12-15T21:00:00Z",
     "type": "STORY",
-    "approved": false,
+    "approved": true,
     "after": "w7-reel-sample",
     "media": [
       "social/ig/w7/reel-try-a-sample.mp4"
@@ -453,7 +453,7 @@
     "id": "w7-carousel-repurpose",
     "at": "2026-12-16T21:00:00Z",
     "type": "CAROUSEL",
-    "approved": false,
+    "approved": true,
     "media": [
       "social/ig/w7/carousel-i-1.jpg",
       "social/ig/w7/carousel-i-2.jpg",
@@ -469,7 +469,7 @@
     "id": "w7-story-repurpose",
     "at": "2026-12-16T21:00:00Z",
     "type": "STORY",
-    "approved": false,
+    "approved": true,
     "after": "w7-carousel-repurpose",
     "media": [
       "social/ig/w7/story-carousel-i-1.jpg"
@@ -479,7 +479,7 @@
     "id": "w7-reel-styles",
     "at": "2026-12-17T21:00:00Z",
     "type": "REELS",
-    "approved": false,
+    "approved": true,
     "media": [
       "social/ig/w7/reel-4-styles.mp4"
     ],
@@ -492,7 +492,7 @@
     "id": "w7-story-styles",
     "at": "2026-12-17T21:00:00Z",
     "type": "STORY",
-    "approved": false,
+    "approved": true,
     "after": "w7-reel-styles",
     "media": [
       "social/ig/w7/reel-4-styles.mp4"
@@ -502,7 +502,7 @@
     "id": "w7-carousel-who-reads",
     "at": "2026-12-18T21:00:00Z",
     "type": "CAROUSEL",
-    "approved": false,
+    "approved": true,
     "media": [
       "social/ig/w7/carousel-j-1.jpg",
       "social/ig/w7/carousel-j-2.jpg",
@@ -518,7 +518,7 @@
     "id": "w7-story-who-reads",
     "at": "2026-12-18T21:00:00Z",
     "type": "STORY",
-    "approved": false,
+    "approved": true,
     "after": "w7-carousel-who-reads",
     "media": [
       "social/ig/w7/story-carousel-j-1.jpg"
@@ -528,7 +528,7 @@
     "id": "w7-reel-custom",
     "at": "2026-12-19T21:00:00Z",
     "type": "REELS",
-    "approved": false,
+    "approved": true,
     "media": [
       "social/ig/w7/reel-make-it-yours.mp4"
     ],
@@ -541,7 +541,7 @@
     "id": "w7-story-custom",
     "at": "2026-12-19T21:00:00Z",
     "type": "STORY",
-    "approved": false,
+    "approved": true,
     "after": "w7-reel-custom",
     "media": [
       "social/ig/w7/reel-make-it-yours.mp4"
@@ -551,7 +551,7 @@
     "id": "w7-story-tips-1",
     "at": "2026-12-20T22:00:00Z",
     "type": "STORY",
-    "approved": false,
+    "approved": true,
     "media": [
       "social/ig/w7/story-tips-1.jpg"
     ]
@@ -560,7 +560,7 @@
     "id": "w7-story-tips-3",
     "at": "2026-12-21T22:00:00Z",
     "type": "STORY",
-    "approved": false,
+    "approved": true,
     "media": [
       "social/ig/w7/story-tips-3.jpg"
     ]
