@@ -25,7 +25,7 @@ const GV = process.env.GRAPH_VERSION || 'v24.0';
 const API = process.env.GRAPH_API || `https://graph.facebook.com/${GV}`;
 const TOKEN = process.env.IG_ACCESS_TOKEN || '';
 const NOW = process.env.NOW ? new Date(process.env.NOW) : new Date();
-const FEED_GAP_H = 20;      // never two feed posts closer than this (spreads a backlog one per day)
+const FEED_GAP_H = 12;      // never two feed posts closer than this (a late post must not push the next one a whole day)
 const MAX_STORIES = 3;      // per run
 const mode = process.argv[2] || '';
 

@@ -425,5 +425,144 @@
     "media": [
       "social/ig/w6/story-soon-2.jpg"
     ]
+  },
+  {
+    "id": "w7-reel-sample",
+    "at": "2026-12-15T21:00:00Z",
+    "type": "REELS",
+    "approved": false,
+    "media": [
+      "social/ig/w7/reel-try-a-sample.mp4"
+    ],
+    "caption": "No video at hand? You can still try it 👇\n\nTap \"Try a sample\" on wordflare.app and watch the AI caption a clip word by word. Pick a style, export, done.\n\nThen do the same with your own video. Free, no sign-up, and your video never leaves your device.\nLink in bio ✨\n\n#captions #reels #contentcreator #videoediting #subtitles #reelstips",
+    "music": "trending",
+    "video_volume": 100,
+    "music_volume": 25
+  },
+  {
+    "id": "w7-story-sample",
+    "at": "2026-12-15T21:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "after": "w7-reel-sample",
+    "media": [
+      "social/ig/w7/reel-try-a-sample.mp4"
+    ]
+  },
+  {
+    "id": "w7-carousel-repurpose",
+    "at": "2026-12-16T21:00:00Z",
+    "type": "CAROUSEL",
+    "approved": false,
+    "media": [
+      "social/ig/w7/carousel-i-1.jpg",
+      "social/ig/w7/carousel-i-2.jpg",
+      "social/ig/w7/carousel-i-3.jpg",
+      "social/ig/w7/carousel-i-4.jpg",
+      "social/ig/w7/carousel-i-5.jpg",
+      "social/ig/w7/carousel-i-6.jpg",
+      "social/ig/w7/carousel-i-7.jpg"
+    ],
+    "caption": "Film once. Post 5 times 🎬\n\n1. The Reel, captions burned in\n2. A 10-second Story with a poll\n3. The same file on TikTok and Shorts\n4. YouTube or LinkedIn with an SRT file\n5. Your best line as a text post\n\nSave this for your next shoot 📌\nCaptions + SRT for free: wordflare.app (link in bio)\n\n#captions #reels #contentcreator #videoediting #subtitles #repurposecontent"
+  },
+  {
+    "id": "w7-story-repurpose",
+    "at": "2026-12-16T21:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "after": "w7-carousel-repurpose",
+    "media": [
+      "social/ig/w7/story-carousel-i-1.jpg"
+    ]
+  },
+  {
+    "id": "w7-reel-styles",
+    "at": "2026-12-17T21:00:00Z",
+    "type": "REELS",
+    "approved": false,
+    "media": [
+      "social/ig/w7/reel-4-styles.mp4"
+    ],
+    "caption": "Same clip, 4 caption styles. Which one would you post? Comment 1, 2, 3 or 4 👇\n\n1 Pop · 2 Box · 3 Karaoke · 4 Neon\nAll 4 are real exports from Wordflare, free in your browser.\nLink in bio ✨\n\n#captions #reels #contentcreator #videoediting #subtitles #reelstips",
+    "music": "trending",
+    "video_volume": 100,
+    "music_volume": 25
+  },
+  {
+    "id": "w7-story-styles",
+    "at": "2026-12-17T21:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "after": "w7-reel-styles",
+    "media": [
+      "social/ig/w7/reel-4-styles.mp4"
+    ]
+  },
+  {
+    "id": "w7-carousel-who-reads",
+    "at": "2026-12-18T21:00:00Z",
+    "type": "CAROUSEL",
+    "approved": false,
+    "media": [
+      "social/ig/w7/carousel-j-1.jpg",
+      "social/ig/w7/carousel-j-2.jpg",
+      "social/ig/w7/carousel-j-3.jpg",
+      "social/ig/w7/carousel-j-4.jpg",
+      "social/ig/w7/carousel-j-5.jpg",
+      "social/ig/w7/carousel-j-6.jpg",
+      "social/ig/w7/carousel-j-7.jpg"
+    ],
+    "caption": "Who actually reads your captions? 👀\n\nPeople on mute, deaf and hard-of-hearing viewers, people who speak another language, people in loud places… and everyone, in the first second.\n\nWrite them for all of them.\nFree animated captions in any language: wordflare.app (link in bio)\n\n#captions #reels #contentcreator #videoediting #subtitles #accessibility"
+  },
+  {
+    "id": "w7-story-who-reads",
+    "at": "2026-12-18T21:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "after": "w7-carousel-who-reads",
+    "media": [
+      "social/ig/w7/story-carousel-j-1.jpg"
+    ]
+  },
+  {
+    "id": "w7-reel-custom",
+    "at": "2026-12-19T21:00:00Z",
+    "type": "REELS",
+    "approved": false,
+    "media": [
+      "social/ig/w7/reel-make-it-yours.mp4"
+    ],
+    "caption": "Make the captions yours 🎨\n\nColor, size, position and words per line, and you see every change live before you export.\n\nFree, no sign-up, right in your browser.\nwordflare.app (link in bio) ✨\n\n#captions #reels #contentcreator #videoediting #subtitles #reelstips",
+    "music": "trending",
+    "video_volume": 100,
+    "music_volume": 25
+  },
+  {
+    "id": "w7-story-custom",
+    "at": "2026-12-19T21:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "after": "w7-reel-custom",
+    "media": [
+      "social/ig/w7/reel-make-it-yours.mp4"
+    ]
+  },
+  {
+    "id": "w7-story-tips-1",
+    "at": "2026-12-20T22:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "media": [
+      "social/ig/w7/story-tips-1.jpg"
+    ]
+  },
+  {
+    "id": "w7-story-tips-3",
+    "at": "2026-12-21T22:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "media": [
+      "social/ig/w7/story-tips-3.jpg"
+    ]
   }
 ]

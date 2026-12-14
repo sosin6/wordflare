@@ -1,0 +1,38 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Layers for the "Which one would you post?" Reel (w7): 4 real Wordflare exports of the same clip in a 2x2 grid.
+     Rendered by tools/social/render-grid-reel.mjs. Each <section> is a 1080x1920 PNG (transparent where needed). -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:transparent;font-family:Inter,sans-serif;color:#fff}
+section{width:1080px;height:1920px;position:relative;overflow:hidden}
+.bg{background:radial-gradient(1300px 1000px at 20% 0%,#3a2a6b 0%,#2a1f4d 38%,#0d0b16 100%)}
+h1{font-family:'Inter Display',Inter;font-weight:900;font-size:120px;line-height:1.02;letter-spacing:-3px;text-align:center}
+mark{background:#FFD43B;color:#0d0b16;padding:0 18px;border-radius:18px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.center{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:56px;padding:0 70px}
+.sub{font-size:52px;font-weight:700;color:#cfc6ef;text-align:center}
+.badge{position:absolute;display:flex;align-items:center;gap:14px;font-weight:900;font-size:40px;text-transform:uppercase;
+  background:rgba(13,11,22,.78);padding:10px 22px 10px 10px;border-radius:999px}
+.badge b{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#FFD43B;color:#0d0b16;font-size:40px}
+.line{position:absolute;background:#0d0b16}
+.ask{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#FFD43B;color:#0d0b16;font-weight:900;font-size:64px;
+  padding:26px 44px;border-radius:30px;white-space:nowrap;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.ai{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-weight:600;font-size:26px;color:#fff;text-shadow:0 2px 8px #000}
+.end{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.end svg{width:220px;height:220px}
+.end .url{font-family:'Inter Display',Inter;font-weight:900;font-size:110px;letter-spacing:-2px;margin-top:40px}
+.end .url span{color:#FFD43B}
+.end .pill{margin-top:34px;background:#FFD43B;color:#0d0b16;font-weight:900;font-size:44px;padding:14px 34px;border-radius:20px;text-transform:uppercase}
+.end p{margin-top:60px;font-size:46px;font-weight:700;color:#cfc6ef}
+</style></head><body>
+<template id="logo"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#1b1533"/><g transform="rotate(-6 32 33)"><rect x="9" y="19" width="46" height="28" rx="7" fill="#FFD43B"/><polyline points="17,26 23.5,40 32,28.5 40.5,40 47,26" fill="none" stroke="#0d0b16" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M51 6c1 5 2.2 6.2 7 7c-4.8.8-6 2-7 7c-1-5-2.2-6.2-7-7c4.8-.8 6-2 7-7z" fill="#FF5C8A"/></svg></template>
+<section id="intro" class="bg center"><h1>Same clip.<br><mark>4 styles.</mark></h1><div class="sub">Which one would you post?</div></section>
+<section id="labels">
+  <div class="line" style="left:537px;top:0;width:6px;height:1920px"></div><div class="line" style="left:0;top:957px;width:1080px;height:6px"></div>
+  <div class="badge" style="left:24px;top:24px"><b>1</b>Pop</div><div class="badge" style="left:564px;top:24px"><b>2</b>Box</div>
+  <div class="badge" style="left:24px;top:984px"><b>3</b>Karaoke</div><div class="badge" style="left:564px;top:984px"><b>4</b>Neon</div>
+  <div class="ai">AI-generated presenter · real Wordflare exports</div></section>
+<section id="ask"><div class="ask">Comment 1, 2, 3 or 4 👇</div></section>
+<section id="endcard" class="bg end"><div class="lg"></div><div class="url">wordflare<span>.app</span></div><div class="pill">Link in bio</div><p>All 4 styles · free · no sign-up</p></section>
+<script>document.querySelectorAll('.lg').forEach(e=>e.innerHTML=document.getElementById('logo').innerHTML)</script>
+</body></html>

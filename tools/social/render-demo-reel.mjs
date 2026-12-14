@@ -1,6 +1,7 @@
 // Builds the "real app demo" Reel from a Playwright recording (record-demo.mjs) + overlays (demo-reel.html).
 // node tools/social/render-demo-reel.mjs <recDir> <out.mp4> "<t_pick>,<t_editor>,<t_export>,<t_exported>"
 // recDir must hold screen.webm and export-*.webm; times are the marks printed by record-demo.mjs (seconds).
+// OVERLAY=<file.html in tools/social> swaps the text layers (default demo-reel.html); HOOK=<seconds> = length of the hook shot.
 import { createRequire } from 'node:module';
 import { execFileSync } from 'node:child_process';
 import { readdirSync, mkdirSync } from 'node:fs';
@@ -11,7 +12,7 @@ const [recDir, out, marks] = [path.resolve(process.argv[2]), path.resolve(proces
 const [tPick, tEditor, tExport, tDone] = marks.split(',').map(Number);
 const L = path.join(recDir, 'layers'); mkdirSync(L, { recursive: true });
 const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
-await p.goto('file://' + path.join(path.dirname(new URL(import.meta.url).pathname), 'demo-reel.html'));
+await p.goto('file://' + path.join(path.dirname(new URL(import.meta.url).pathname), process.env.OVERLAY || 'demo-reel.html'));
 await p.evaluate(() => document.fonts.ready);
 for (const id of await p.$$eval('section', (s) => s.map((x) => x.id))) await (await p.$('#' + id)).screenshot({ path: `${L}/${id}.png`, omitBackground: true });
 await b.close();
@@ -19,7 +20,8 @@ const screen = path.join(recDir, 'screen.webm');
 const exp = path.join(recDir, readdirSync(recDir).find((f) => f.startsWith('export-')));
 const ff = (...a) => execFileSync('ffmpeg', ['-v', 'error', '-y', ...a], { stdio: 'inherit' });
 // segment = [start, end, speed, layer]
-const segs = [[tPick - 0.9, tPick - 0.1, 1, 'frame-hook'], [tPick - 0.1, tEditor + 0.3, 1, 'frame-1'], [tEditor + 0.3, tExport - 0.2, 1.6, 'frame-2'], [tExport - 0.2, tDone + 0.3, 4, 'frame-3']];
+const hook = +(process.env.HOOK || 0.8);
+const segs = [[tPick - 0.1 - hook, tPick - 0.1, 1, 'frame-hook'], [tPick - 0.1, tEditor + 0.3, 1, 'frame-1'], [tEditor + 0.3, tExport - 0.2, 1.6, 'frame-2'], [tExport - 0.2, tDone + 0.3, 4, 'frame-3']];
 const parts = [];
 segs.forEach(([s, e, sp, layer], i) => {
   const o = path.join(recDir, `seg${i}.mp4`); parts.push(o);
