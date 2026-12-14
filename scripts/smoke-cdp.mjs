@@ -134,6 +134,14 @@ await evalJs(`document.getElementById('retryLang').value='spanish'; document.get
 await sleep(300);
 check('retry produces captions', await waitFor(`document.getElementById('app').dataset.state === 'editor' && window.__wf.state.chunks.length > 2 && document.getElementById('retryBox').hidden`));
 
+// "Try a sample" button (home): loads the bundled clip and opens the editor without a file
+await nav(`http://localhost:${PORT}/?e2e=1`);
+await evalJs('window.WF.debug = true');
+{ const n = logs.length;
+  await evalJs(`document.getElementById('sampleBtn').click()`);
+  check('sample button opens editor', await waitFor(`document.getElementById('app').dataset.state === 'editor' && window.__wf.state.chunks.length > 2`));
+  check('sample tracked', logs.slice(n).some((l) => l.includes('sample_picked'))); }
+
 // mobile layout
 await S('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 2, mobile: true });
 await evalJs(`window.scrollTo(0,0)`); await sleep(300);
