@@ -257,5 +257,10 @@
     "permalink": "https://www.instagram.com/stories/wordflare.app/4053179995418924992",
     "feed": false,
     "published_at": "2026-12-16T04:51:05.719Z"
+  },
+  "w7-carousel-repurpose": {
+    "last_error": "POST /17841466619458022/media: An unknown error has occurred. (code 1, OAuthException)",
+    "tries": 1,
+    "failed_at": "2026-12-16T22:48:42.642Z"
   }
 }
