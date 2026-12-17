@@ -259,8 +259,15 @@
     "published_at": "2026-12-16T04:51:05.719Z"
   },
   "w7-carousel-repurpose": {
-    "last_error": "POST /17841466619458022/media: An unknown error has occurred. (code 1, OAuthException)",
-    "tries": 1,
-    "failed_at": "2026-12-16T22:48:42.642Z"
+    "media_id": "18102456269654541",
+    "permalink": "https://www.instagram.com/p/DhCJyt1lr-u/",
+    "feed": true,
+    "published_at": "2026-12-17T02:54:07.347Z"
+  },
+  "w7-story-repurpose": {
+    "media_id": "18124549363958518",
+    "permalink": "https://www.instagram.com/stories/wordflare.app/4053845895904922776",
+    "feed": false,
+    "published_at": "2026-12-17T02:54:07.347Z"
   }
 }
