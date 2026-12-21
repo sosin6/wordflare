@@ -44,6 +44,13 @@ const hreflang = (page) => {
 };
 const LANDINGS = JSON.parse(readFileSync(join(ROOT, 'content', 'landings.json'), 'utf8'));
 const landingPath = (id) => (l) => pagePath(l, LANDINGS[id][l].slug);
+const BLOG = JSON.parse(readFileSync(join(ROOT, 'content', 'blog.json'), 'utf8')).sort((a, b) => b.date.localeCompare(a.date));
+const postPath = (post) => (l) => pagePath(l, `blog/${post[l].slug}`);
+const BLOG_UI = {
+  en: { title: 'Blog: captions for Reels, TikTok & Shorts', intro: 'Guides and tips to make videos people watch on mute.', back: 'All articles', cta: 'Try Wordflare free', short: 'Try it free', ctaSub: 'Free, no sign-up, right in your browser.' },
+  es: { title: 'Blog: subtítulos para Reels, TikTok y Shorts', intro: 'Guías y consejos para hacer videos que se entienden sin sonido.', back: 'Todos los artículos', cta: 'Probá Wordflare gratis', short: 'Probalo gratis', ctaSub: 'Gratis, sin registro, en tu navegador.' },
+  pt: { title: 'Blog: legendas para Reels, TikTok e Shorts', intro: 'Guias e dicas para fazer vídeos que funcionam sem som.', back: 'Todos os artigos', cta: 'Experimente o Wordflare grátis', short: 'Teste grátis', ctaSub: 'Grátis, sem cadastro, no seu navegador.' },
+};
 
 function write(rel, content) {
   const file = join(DIST, rel);
@@ -67,6 +74,7 @@ function build() {
 
   const indexTpl = readFileSync(join(ROOT, 'templates', 'index.html'), 'utf8');
   const legalTpl = readFileSync(join(ROOT, 'templates', 'legal.html'), 'utf8');
+  const articleTpl = readFileSync(join(ROOT, 'templates', 'article.html'), 'utf8');
   const urls = [];
 
   for (const lang of LANGS) {
@@ -95,7 +103,7 @@ function build() {
     ]).replace(/</g, '\\u003c');
     const usesLinks = (exceptId) => Object.keys(LANDINGS).filter((id) => id !== exceptId)
       .map((id) => `<li><a href="${landingPath(id)(lang)}">${esc(LANDINGS[id][lang].label)}</a></li>`).join('');
-    const footLinks = Object.keys(LANDINGS).map((id) => `<a href="${landingPath(id)(lang)}">${esc(LANDINGS[id][lang].label)}</a>`).join('\n      ');
+    const footLinks = `<a href="${pagePath(lang, 'blog')}">Blog</a>\n      ` + Object.keys(LANDINGS).map((id) => `<a href="${landingPath(id)(lang)}">${esc(LANDINGS[id][lang].label)}</a>`).join('\n      ');
 
     const base = {
       ...L, lang, site: SITE, cfg: CONFIG, version: VERSION, runtimeJson,
@@ -146,6 +154,29 @@ function build() {
       write(join(path.slice(1), 'index.html'), render(indexTpl, ctx));
       urls.push(path);
     }
+
+    // ---- blog (articles in content/blog.json, same article linked across languages by hreflang)
+    const B = BLOG_UI[lang];
+    const fmtDate = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString(lang, { year: 'numeric', month: 'long', day: 'numeric' });
+    const art = (pageTitle, pageDescription, page, body, jsonLd) => {
+      const url = SITE + toPathFor(page)(lang);
+      return render(articleTpl, { ...base, pageTitle, pageDescription, canonical: url, ctaShort: B.short, blogUrl: pagePath(lang, 'blog'),
+        html: { hreflang: hreflang(page), body, jsonLd: JSON.stringify(jsonLd).replace(/</g, '\\u003c') } });
+    };
+    const ctaBox = `<p class="article-cta"><a class="btn btn-primary" href="${pagePath(lang)}?utm_source=blog&utm_medium=article">${esc(B.cta)}</a><br><span class="muted small">${esc(B.ctaSub)}</span></p>`;
+    for (const post of BLOG) {
+      const P = post[lang]; const page = postPath(post);
+      const body = `<p class="muted small"><a href="${pagePath(lang, 'blog')}">← ${esc(B.back)}</a> · <time datetime="${post.date}">${esc(fmtDate(post.date))}</time></p>` +
+        `<h1>${esc(P.title)}</h1>${P.body}${ctaBox}`;
+      write(join(page(lang).slice(1), 'index.html'), art(P.title, P.description, page, body,
+        { '@context': 'https://schema.org', '@type': 'Article', headline: P.title, description: P.description, datePublished: post.date, inLanguage: lang,
+          author: { '@type': 'Organization', name: 'Wordflare', url: SITE }, publisher: { '@type': 'Organization', name: 'Wordflare' }, mainEntityOfPage: SITE + page(lang) }));
+      urls.push(page(lang));
+    }
+    const list = BLOG.map((post) => `<article class="post-card"><h2><a href="${postPath(post)(lang)}">${esc(post[lang].title)}</a></h2><p>${esc(post[lang].description)}</p><p class="muted small">${esc(fmtDate(post.date))}</p></article>`).join('');
+    write(join(pagePath(lang, 'blog').slice(1), 'index.html'), art(B.title, B.intro, 'blog', `<h1>${esc(B.title)}</h1><p>${esc(B.intro)}</p>${list}${ctaBox}`,
+      { '@context': 'https://schema.org', '@type': 'Blog', name: B.title, url: SITE + pagePath(lang, 'blog'), inLanguage: lang }));
+    urls.push(pagePath(lang, 'blog'));
 
     // ---- legal pages
     for (const page of ['privacy', 'terms']) {

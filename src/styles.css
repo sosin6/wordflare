@@ -242,3 +242,16 @@ section h2 { font-size: clamp(1.6rem, 4vw, 2.3rem); letter-spacing: -.03em; font
 .uses { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 0; }
 .uses a { display: inline-block; padding: 10px 16px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line-2); color: var(--text); text-decoration: none; font-weight: 700; }
 .uses a:hover { border-color: var(--yellow); }
+
+/* blog */
+.article h1 { margin-top: 10px; }
+.article h3 { font-size: 1.05rem; margin: 20px 0 6px; }
+.article ol, .article ul { padding-left: 1.3em; }
+.article li { margin: 6px 0; }
+.article a { color: #FFD43B; }
+.article code { background: #1b1533; padding: 1px 6px; border-radius: 6px; }
+.article-cta { text-align: center; margin: 40px 0 10px; }
+.article-cta .btn { color: #0d0b16; }
+.post-card { border: 1px solid #3a2f63; border-radius: 18px; padding: 18px 22px; margin: 18px 0; background: #1b1533; }
+.post-card h2 { margin: 0 0 6px; }
+.post-card p { margin: 6px 0; }
