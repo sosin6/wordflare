@@ -5,6 +5,7 @@
 //   node scripts/ig-publish.mjs --check    verify the token and show the connected account (no posting)
 //   node scripts/ig-publish.mjs --validate check the queue and local media files (no network)
 //   node scripts/ig-publish.mjs --audio    list the trending music the Audio API offers this account
+//   node scripts/ig-publish.mjs --wait     sleep until the next approved post is due (max WAIT_MAX_MIN, default 320)
 //
 // Reels can carry Instagram library music (Audio API, Facebook Login only): queue item
 // "music": "trending" (top trending track not used in the last 10 posts), {"search": "..."} or
@@ -170,6 +171,20 @@ async function publish(ig, it) {
 const errs = validate();
 if (errs.length) { console.error('Queue problems:\n- ' + errs.join('\n- ')); process.exit(1); }
 if (mode === '--validate') { console.log(`queue OK (${queue.length} items)`); process.exit(0); }
+// GitHub runs the "every 15 min" cron only every 3–6 h, so posts went out hours late. A scheduled run
+// that finds the next approved post due within WAIT_MAX_MIN sleeps until its time, then the publish
+// step posts it on time (public repo: Actions minutes are free; job timeout is 6 h).
+if (mode === '--wait') {
+  const maxMs = Number(process.env.WAIT_MAX_MIN || 320) * 6e4;
+  const next = queue.filter(it => it.approved === true && !state[it.id]?.media_id && (state[it.id]?.tries || 0) < 3)
+    .map(it => new Date(it.at).getTime()).filter(t => t > NOW.getTime()).sort((a, b) => a - b)[0];
+  const ms = next ? next - NOW.getTime() + 30e3 : 0;
+  if (!next || ms > maxMs) { console.log(next ? `Next post at ${new Date(next).toISOString()}: too far, not waiting.` : 'No upcoming posts.'); process.exit(0); }
+  console.log(`Waiting ${Math.round(ms / 6e4)} min for the post due at ${new Date(next).toISOString()}`);
+  if (!process.env.DRY_RUN) await new Promise(r => setTimeout(r, ms));
+  process.exit(0);
+}
+
 if (!TOKEN) { console.error('IG_ACCESS_TOKEN is not set (GitHub > Settings > Secrets and variables > Actions).'); process.exit(mode === '--check' ? 1 : 0); }
 
 if (mode === '--check') {
