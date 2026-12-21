@@ -564,5 +564,155 @@
     "media": [
       "social/ig/w7/story-tips-3.jpg"
     ]
+  },
+  {
+    "id": "w8-reel-languages",
+    "at": "2026-12-22T21:00:00Z",
+    "type": "REELS",
+    "approved": false,
+    "media": [
+      "social/ig/w8/reel-any-language-live.mp4"
+    ],
+    "music": "trending",
+    "video_volume": 100,
+    "music_volume": 25,
+    "caption": "Not in English? Your captions don't have to be either 🌍\n\nReal Wordflare exports, word by word: Spanish and Portuguese. Pick the spoken language (or let it detect it), drop your video, export.\n\n16 languages. Free, no sign-up, right in your browser.\nwordflare.app (link in bio) ✨\n\nAI-generated presenter.\n#captions #subtitles #reels #contentcreator #multilingual #videoediting"
+  },
+  {
+    "id": "w8-story-languages",
+    "at": "2026-12-22T21:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "after": "w8-reel-languages",
+    "media": [
+      "social/ig/w8/reel-any-language-live.mp4"
+    ]
+  },
+  {
+    "id": "w8-carousel-words",
+    "at": "2026-12-23T21:00:00Z",
+    "type": "CAROUSEL",
+    "approved": false,
+    "media": [
+      "social/ig/w8/carousel-k-1.jpg",
+      "social/ig/w8/carousel-k-2.jpg",
+      "social/ig/w8/carousel-k-3.jpg",
+      "social/ig/w8/carousel-k-4.jpg",
+      "social/ig/w8/carousel-k-5.jpg",
+      "social/ig/w8/carousel-k-6.jpg",
+      "social/ig/w8/carousel-k-7.jpg"
+    ],
+    "caption": "1, 2 or 3 words per line? 🤔\n\n1 word = punchy hooks\n2 words = the sweet spot for most Reels\n3–4 words = calm explainers and podcasts\n\nBonus: highlight only ONE word per line.\nSave this for your next edit 📌\n\nTry all 3 on your own video at wordflare.app (link in bio)\n\n#captions #reelstips #contentcreator #videoediting #subtitles #creatortips"
+  },
+  {
+    "id": "w8-story-words",
+    "at": "2026-12-23T21:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "after": "w8-carousel-words",
+    "media": [
+      "social/ig/w8/story-carousel-k-1.jpg"
+    ]
+  },
+  {
+    "id": "w8-reel-no-upload",
+    "at": "2026-12-24T21:00:00Z",
+    "type": "REELS",
+    "approved": false,
+    "media": [
+      "social/ig/w8/reel-no-upload.mp4"
+    ],
+    "music": "trending",
+    "video_volume": 100,
+    "music_volume": 25,
+    "caption": "Where does your video go when you add captions? 👀\n\nWith Wordflare: nowhere. The AI runs inside your browser, so your video never leaves your phone or computer. Video uploaded: 0 MB.\n\nFree, no sign-up. wordflare.app (link in bio)\n\nAI-generated presenter.\n#privacy #captions #reels #contentcreator #videoediting #subtitles"
+  },
+  {
+    "id": "w8-story-no-upload",
+    "at": "2026-12-24T21:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "after": "w8-reel-no-upload",
+    "media": [
+      "social/ig/w8/reel-no-upload.mp4"
+    ]
+  },
+  {
+    "id": "w8-story-start-1",
+    "at": "2026-12-25T22:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "media": [
+      "social/ig/w8/story-start-1.jpg"
+    ]
+  },
+  {
+    "id": "w8-story-start-2",
+    "at": "2026-12-25T22:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "after": "w8-story-start-1",
+    "media": [
+      "social/ig/w8/story-start-2.jpg"
+    ]
+  },
+  {
+    "id": "w8-story-start-3",
+    "at": "2026-12-25T22:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "after": "w8-story-start-2",
+    "media": [
+      "social/ig/w8/story-start-3.jpg"
+    ]
+  },
+  {
+    "id": "w8-carousel-january",
+    "at": "2026-12-26T21:00:00Z",
+    "type": "CAROUSEL",
+    "approved": false,
+    "media": [
+      "social/ig/w8/carousel-l-1.jpg",
+      "social/ig/w8/carousel-l-2.jpg",
+      "social/ig/w8/carousel-l-3.jpg",
+      "social/ig/w8/carousel-l-4.jpg",
+      "social/ig/w8/carousel-l-5.jpg",
+      "social/ig/w8/carousel-l-6.jpg",
+      "social/ig/w8/carousel-l-7.jpg"
+    ],
+    "caption": "5 Reel ideas for January 🎬 (save this)\n\n1. My 2027 goals in 30 seconds\n2. What I'd stop doing in 2027\n3. Answer one real comment\n4. A \"Day 1\" series\n5. Your best Reel, in another language\n\nAll of them work on mute, as long as they have captions. Which one are you filming first? 👇\n\nwordflare.app (link in bio)\n\n#contentideas #reelsideas #contentcreator #newyear #captions #creatortips"
+  },
+  {
+    "id": "w8-story-january",
+    "at": "2026-12-26T21:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "after": "w8-carousel-january",
+    "media": [
+      "social/ig/w8/story-carousel-l-1.jpg"
+    ]
+  },
+  {
+    "id": "w8-reel-srt",
+    "at": "2026-12-27T21:00:00Z",
+    "type": "REELS",
+    "approved": false,
+    "media": [
+      "social/ig/w8/reel-srt.mp4"
+    ],
+    "music": "trending",
+    "video_volume": 100,
+    "music_volume": 25,
+    "caption": "Need a .srt file for YouTube? 📄\n\nWordflare gives you both: animated captions burned into the video for Reels and TikTok, and a .srt subtitle file for YouTube, Vimeo or LinkedIn. Same video, one tap.\n\nFree, no sign-up. wordflare.app (link in bio)\n\nAI-generated presenter.\n#youtube #subtitles #srt #captions #contentcreator #videoediting"
+  },
+  {
+    "id": "w8-story-srt",
+    "at": "2026-12-27T21:00:00Z",
+    "type": "STORY",
+    "approved": false,
+    "after": "w8-reel-srt",
+    "media": [
+      "social/ig/w8/reel-srt.mp4"
+    ]
   }
 ]

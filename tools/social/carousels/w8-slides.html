@@ -1,0 +1,117 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;font-family:Inter,sans-serif;color:#fff}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;
+  background:radial-gradient(1200px 900px at 20% 0%,#3a2a6b 0%,#2a1f4d 35%,#0d0b16 100%);
+  padding:96px 88px;display:flex;flex-direction:column;margin-bottom:20px}
+.top{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:30px;color:#b9aee0}
+.brand{display:flex;align-items:center;gap:16px;color:#fff;font-weight:700}
+.brand svg{width:56px;height:56px}
+.count{font-size:28px;color:#8f84b8}
+h1{font-family:'Inter Display',Inter;font-weight:900;font-size:104px;line-height:1.02;letter-spacing:-2px;margin-top:120px}
+h2{font-family:'Inter Display',Inter;font-weight:900;font-size:76px;line-height:1.05;letter-spacing:-1.5px;margin-top:56px}
+.kicker{font-weight:800;font-size:32px;color:#FF5C8A;letter-spacing:3px;text-transform:uppercase;margin-top:64px}
+mark{background:#FFD43B;color:#0d0b16;padding:0 14px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.y{color:#FFD43B}
+.sub{font-size:40px;color:#cfc6ef;margin-top:36px;line-height:1.3;font-weight:500}
+.swipe{position:absolute;right:88px;bottom:96px;font-size:34px;font-weight:700;color:#FFD43B}
+.foot{position:absolute;left:88px;bottom:96px;font-size:30px;color:#8f84b8;font-weight:600}
+.spark{position:absolute;right:90px;top:250px;width:140px}
+.pair{display:flex;gap:56px;justify-content:center;margin-top:auto;margin-bottom:0}
+.ph{width:350px;height:600px;border-radius:44px;position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#4a5866,#232b33);border:6px solid #0d0b16;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.ph .head{position:absolute;left:50%;top:120px;width:150px;height:150px;border-radius:50%;background:#6b7884;transform:translateX(-50%)}
+.ph .body{position:absolute;left:50%;top:285px;width:270px;height:420px;border-radius:120px 120px 0 0;background:#6b7884;transform:translateX(-50%)}
+.ph.bright{background:linear-gradient(160deg,#fff6d9,#ffe9a8)}
+.ph.bright .head,.ph.bright .body{background:#f3d98b}
+.cap{position:absolute;left:24px;right:24px;text-align:center;font-weight:900;text-transform:uppercase}
+.lab{position:absolute;top:-2px;left:50%;transform:translateX(-50%);}
+.tag{display:block;text-align:center;font-size:34px;font-weight:800;margin-top:22px}
+.bad{color:#FF5C8A}.good{color:#7CF29A}
+.ui{position:absolute;right:16px;bottom:60px;display:flex;flex-direction:column;gap:22px}
+.ui i{display:block;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.85)}
+.uitxt{position:absolute;left:22px;right:80px;bottom:30px}
+.uitxt b{display:block;height:20px;border-radius:10px;background:rgba(255,255,255,.85);margin-top:12px}
+.zone{position:absolute;left:0;right:0;bottom:0;height:190px;background:repeating-linear-gradient(45deg,rgba(255,92,138,.18) 0 14px,transparent 14px 28px)}
+.wrap{display:flex;flex-direction:column;align-items:center}
+.drop{margin:auto auto 80px;width:820px;height:520px;border:6px dashed #FFD43B;border-radius:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;background:rgba(255,212,59,.06)}
+.drop .ic{width:140px;height:140px;border-radius:32px;background:#FFD43B;display:flex;align-items:center;justify-content:center}
+.drop p{font-size:44px;font-weight:800}
+.drop small{font-size:30px;color:#b9aee0}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:auto;margin-bottom:80px}
+.chip{height:200px;border-radius:32px;background:#1b1533;border:3px solid #3a2f63;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}
+.chip .n{font-size:28px;color:#b9aee0;font-weight:700}
+.chip .w{font-size:56px;font-weight:900;text-transform:uppercase}
+.list{margin-top:auto;margin-bottom:80px;display:flex;flex-direction:column;gap:26px}
+.li{display:flex;align-items:center;gap:28px;font-size:44px;font-weight:700;background:#1b1533;border:3px solid #3a2f63;border-radius:28px;padding:30px 36px}
+.li .ck{width:64px;height:64px;border-radius:50%;background:#FFD43B;color:#0d0b16;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:40px;flex:none}
+.cta{margin:auto 0 0;text-align:center}
+.cta .logo{width:220px;height:220px;margin:0 auto 48px}
+.cta .url{display:inline-block;background:#FFD43B;color:#0d0b16;font-weight:900;font-size:64px;padding:26px 56px;border-radius:999px;margin-top:48px}
+.cta .bio{font-size:38px;color:#cfc6ef;margin-top:30px;font-weight:600}
+.bar{height:16px;border-radius:8px;background:#3a2f63;overflow:hidden;width:700px;margin:0 auto}
+.bar span{display:block;height:100%;width:72%;background:linear-gradient(90deg,#FFD43B,#FF5C8A)}
+.style-row{display:flex;align-items:center;gap:40px;margin-top:auto;margin-bottom:60px}
+.big{flex:none;width:430px;height:430px;border-radius:40px;background:linear-gradient(160deg,#4a5866,#232b33);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;font-size:58px;font-weight:900;text-transform:uppercase;border:6px solid #0d0b16;box-shadow:0 20px 60px rgba(0,0,0,.5);text-align:center;line-height:1.1}
+.big.bright{background:linear-gradient(160deg,#fff6d9,#ffe9a8)}
+.big.night{background:linear-gradient(160deg,#141a3a,#05060f)}
+.uses{display:flex;flex-direction:column;gap:20px}
+.uses div{font-size:38px;font-weight:700;background:#1b1533;border:3px solid #3a2f63;border-radius:24px;padding:20px 28px}
+.num{font-family:'Inter Display',Inter;font-weight:900;font-size:220px;line-height:1;color:#FFD43B;margin-top:40px}
+.demo{margin:auto 0 70px;display:flex;justify-content:center}
+.demo .big{width:640px;height:520px;font-size:72px}
+</style><style>
+.plat{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:auto;margin-bottom:70px}
+.plat div{height:150px;border-radius:28px;background:#1b1533;border:3px solid #3a2f63;display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:800}
+.plat div.on{background:#FFD43B;color:#0d0b16;border-color:#FFD43B}
+.srt{margin:auto 0 70px;background:#120e22;border:3px solid #3a2f63;border-radius:28px;padding:36px 44px;font-family:ui-monospace,Menlo,monospace;font-size:36px;line-height:1.45;color:#cfc6ef}
+.srt b{color:#FFD43B;font-weight:700}
+.quote{margin:auto 0 70px;background:#fff;color:#0d0b16;border-radius:32px;padding:48px 52px;font-size:56px;font-weight:800;line-height:1.2}
+.quote small{display:block;font-size:30px;color:#6b6580;font-weight:600;margin-top:24px}
+.emo{font-size:260px;line-height:1;margin:auto;text-align:center;filter:drop-shadow(0 20px 40px rgba(0,0,0,.5))}
+.who .sub{margin-bottom:70px}
+</style>
+</head><body>
+<template id="logo"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#1b1533"/><g transform="rotate(-6 32 33)"><rect x="9" y="19" width="46" height="28" rx="7" fill="#FFD43B"/><polyline points="17,26 23.5,40 32,28.5 40.5,40 47,26" fill="none" stroke="#0d0b16" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M51 6c1 5 2.2 6.2 7 7c-4.8.8-6 2-7 7c-1-5-2.2-6.2-7-7c4.8-.8 6-2 7-7z" fill="#FF5C8A"/></svg></template>
+<!-- Carousel K: words per line; Carousel L: 5 Reel ideas for January (w8) -->
+<section class="s" id="k1" data-set="carrusel-K-words-per-line"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">1/7</div></div>
+<svg class="spark" viewBox="0 0 24 24"><path d="M12 0c1 6 3 9 12 12c-9 3-11 6-12 12c-1-6-3-9-12-12c9-3 11-6 12-12z" fill="#FF5C8A"/></svg>
+<div class="kicker">Caption settings</div><h1>1, 2 or 3 words<br><mark>per line?</mark></h1><div class="sub">The one setting that changes how your Reel feels.</div><div class="swipe">Swipe →</div></section>
+<section class="s" id="k2" data-set="carrusel-K-words-per-line"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">2/7</div></div>
+<div class="kicker">1 word</div><h2>Punchy and fast</h2><div class="sub">High energy. Great for hooks, hype and short sentences.</div><div class="demo"><div class="big"><span style="-webkit-text-stroke:10px #000;paint-order:stroke fill"><span class="y">STOP</span></span></div></div></section>
+<section class="s" id="k3" data-set="carrusel-K-words-per-line"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">3/7</div></div>
+<div class="kicker">2 words</div><h2>The sweet spot</h2><div class="sub">Works for most talking Reels: easy to read, still feels alive.</div><div class="demo"><div class="big"><span style="-webkit-text-stroke:10px #000;paint-order:stroke fill">STOP <span class="y">SCROLLING</span></span></div></div></section>
+<section class="s" id="k4" data-set="carrusel-K-words-per-line"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">4/7</div></div>
+<div class="kicker">3–4 words</div><h2>Calm and clear</h2><div class="sub">Tutorials, explainers and podcast clips: people read whole ideas.</div><div class="demo"><div class="big"><span style="-webkit-text-stroke:10px #000;paint-order:stroke fill">STOP SCROLLING<br><span class="y">AND LISTEN</span></span></div></div></section>
+<section class="s" id="k5" data-set="carrusel-K-words-per-line"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">5/7</div></div>
+<div class="kicker">Rule of thumb</div><h2>Match it to how you talk</h2><div class="list"><div class="li"><span class="ck">1</span>Your hook (first 2 s) → 1 word</div><div class="li"><span class="ck">2</span>Fast talker → 1–2 words</div><div class="li"><span class="ck">3</span>Calm explainer → 3–4 words</div></div></section>
+<section class="s" id="k6" data-set="carrusel-K-words-per-line"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">6/7</div></div>
+<div class="kicker">Bonus</div><h2>Highlight one word per line</h2><div class="sub">Color only the word that carries the meaning. If everything is yellow, nothing is.</div><div class="demo"><div class="big"><span style="-webkit-text-stroke:10px #000;paint-order:stroke fill">ONLY ONE <span class="y">WORD</span><br>POPS</span></div></div></section>
+<section class="s" id="k7" data-set="carrusel-K-words-per-line"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">7/7</div></div>
+<div class="cta"><div class="logo L"></div><h2 style="margin-top:0">Try all 3 on <span class="y">your</span> video</h2>
+<div class="sub">Wordflare has a "words per caption" slider and a highlight color. Free, no sign-up.</div>
+<div class="url">wordflare.app</div><div class="bio">Link in bio 👆</div></div></section>
+<section class="s" id="l1" data-set="carrusel-L-january-ideas"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">1/7</div></div>
+<svg class="spark" viewBox="0 0 24 24"><path d="M12 0c1 6 3 9 12 12c-9 3-11 6-12 12c-1-6-3-9-12-12c9-3 11-6 12-12z" fill="#FF5C8A"/></svg>
+<div class="kicker">Save for January</div><h1>5 Reel ideas<br><mark>for January</mark></h1><div class="sub">Easy to film, and every one of them works on mute.</div><div class="swipe">Swipe →</div></section>
+<section class="s who" id="l2" data-set="carrusel-L-january-ideas"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">2/7</div></div>
+<div class="kicker">Idea 1</div><h2>My 2027 goals in 30 seconds</h2><div class="emo">🎯</div><div class="sub" style="margin-top:0;margin-bottom:20px">One goal per caption line. Goal lists get saved and shared.</div></section>
+<section class="s who" id="l3" data-set="carrusel-L-january-ideas"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">3/7</div></div>
+<div class="kicker">Idea 2</div><h2>What I'd stop doing in 2027</h2><div class="emo">🛑</div><div class="sub" style="margin-top:0;margin-bottom:20px">The mistakes of your niche. Put each "stop" on screen as you say it.</div></section>
+<section class="s who" id="l4" data-set="carrusel-L-january-ideas"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">4/7</div></div>
+<div class="kicker">Idea 3</div><h2>Answer one real comment</h2><div class="emo">💬</div><div class="sub" style="margin-top:0;margin-bottom:20px">Reply on camera to a question you got. Captions let people skim the answer.</div></section>
+<section class="s who" id="l5" data-set="carrusel-L-january-ideas"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">5/7</div></div>
+<div class="kicker">Idea 4</div><h2>A "Day 1" series</h2><div class="emo">🎬</div><div class="sub" style="margin-top:0;margin-bottom:20px">Start something on January 1 and post the updates. Same captions style every episode.</div></section>
+<section class="s who" id="l6" data-set="carrusel-L-january-ideas"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">6/7</div></div>
+<div class="kicker">Idea 5</div><h2>The same video in another language</h2><div class="emo">🌍</div><div class="sub" style="margin-top:0;margin-bottom:20px">Film your best Reel again in Spanish or Portuguese. New audience, same idea.</div></section>
+<section class="s" id="l7" data-set="carrusel-L-january-ideas"><div class="top"><div class="brand"><span class="L"></span>wordflare</div><div class="count">7/7</div></div>
+<div class="cta"><div class="logo L"></div><h2 style="margin-top:0">Film it. <span class="y">We caption it.</span></h2>
+<div class="sub">Word-by-word animated captions in 16 languages, right in your browser. Free, no sign-up.</div>
+<div class="url">wordflare.app</div><div class="bio">Link in bio 👆</div></div></section>
+<script>
+const t=document.getElementById('logo').innerHTML;
+document.querySelectorAll('.L').forEach(e=>e.innerHTML=t);
+</script>
+</body></html>

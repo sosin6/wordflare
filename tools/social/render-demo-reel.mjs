@@ -1,6 +1,7 @@
 // Builds the "real app demo" Reel from a Playwright recording (record-demo.mjs) + overlays (demo-reel.html).
 // node tools/social/render-demo-reel.mjs <recDir> <out.mp4> "<t_pick>,<t_editor>,<t_export>,<t_exported>"
 // recDir must hold screen.webm and export-*.webm; times are the marks printed by record-demo.mjs (seconds).
+// EXTRA=<section>:<seconds> adds that layer as a still card before the end card (w8 .srt Reel).
 // OVERLAY=<file.html in tools/social> swaps the text layers (default demo-reel.html); HOOK=<seconds> = length of the hook shot.
 import { createRequire } from 'node:module';
 import { execFileSync } from 'node:child_process';
@@ -33,6 +34,11 @@ const r = path.join(recDir, 'seg-result.mp4'); parts.push(r);
 ff('-i', exp, '-i', `${L}/result.png`, '-i', `${L}/ailabel.png`,
   '-filter_complex', `[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30[v];[v][1:v]overlay=0:0:enable='lt(t,1.4)'[a];[a][2:v]overlay=0:0:enable='gte(t,1.4)',format=yuv420p[o];[0:a]aresample=48000,loudnorm=I=-14:TP=-1.5[au]`,
   '-map', '[o]', '-map', '[au]', '-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast', '-c:a', 'aac', '-ar', '48000', r);
+if (process.env.EXTRA) {
+  const [id, t] = process.env.EXTRA.split(':'); const x = path.join(recDir, 'seg-extra.mp4'); parts.push(x);
+  ff('-loop', '1', '-t', t, '-i', `${L}/${id}.png`, '-f', 'lavfi', '-t', t, '-i', 'anullsrc=r=48000:cl=stereo',
+    '-vf', 'fps=30,format=yuv420p', '-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast', '-c:a', 'aac', '-ar', '48000', '-shortest', x);
+}
 const e = path.join(recDir, 'seg-end.mp4'); parts.push(e);
 ff('-loop', '1', '-t', '2.2', '-i', `${L}/endcard.png`, '-f', 'lavfi', '-t', '2.2', '-i', 'anullsrc=r=48000:cl=stereo',
   '-vf', 'fps=30,format=yuv420p', '-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast', '-c:a', 'aac', '-ar', '48000', '-shortest', e);

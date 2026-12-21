@@ -2,6 +2,9 @@
 // node tools/social/record-w7.mjs <scenario> <input.mp4> <words.json> <outDir>
 //   sample  : home -> tap "Try a sample" -> editor -> 2 styles -> export      (screen.webm + export-*.webm)
 //   styles  : exports the same clip in pop, box, karaoke and neon              (export-<style>.webm, no screen)
+//   lang    : (w8) env PAGE=/es/ SPOKEN=spanish STYLE=box: localized home -> pick spoken language -> clip -> editor -> export
+//   privacy : (w8) clip -> editor -> export, counting every byte the page sends (prints uploaded=<bytes>)
+//   srt     : (w8) clip -> editor -> 'Download .srt' (saves export-*.webm too, for the result shot)
 //   custom  : clip -> editor -> colors, size, position, words per line -> export (screen.webm + export-*.webm)
 // words.json = [{text,start,end}] (the cloud workspace can't download Whisper, so e2e mode gets the clip's real words).
 // For "sample" the clip is the one the app itself loads (public/sample/wordflare-sample.mp4); <input.mp4> is ignored.
@@ -17,7 +20,7 @@ const words = readFileSync(wordsFile, 'utf8');
 mkdirSync(outDir, { recursive: true });
 const server = await serve(4199);
 const b = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
-const T0 = Date.now(); const mark = (n) => console.log(n, ((Date.now() - T0) / 1000).toFixed(2));
+let sent = 0; const T0 = Date.now(); const mark = (n) => console.log(n, ((Date.now() - T0) / 1000).toFixed(2));
 
 async function session(record) {
   const ctx = await b.newContext({
@@ -25,12 +28,13 @@ async function session(record) {
     ...(record ? { recordVideo: { dir: outDir, size: { width: 780, height: 1688 } } } : {}),
   });
   const p = await ctx.newPage();
+  p.on('request', (r) => { sent += (r.postDataBuffer()?.length || 0); });
   await p.route('**/assets/app.js*', async (route) => {
     const res = await route.fetch(); let body = await res.text();
     body = body.replace(/function fakeWords\(duration\) \{/, `function fakeWords(duration) { return ${words};`);
     await route.fulfill({ response: res, body });
   });
-  await p.goto('http://localhost:4199/?e2e=1'); await p.waitForTimeout(1500);
+  await p.goto(`http://localhost:4199${process.env.PAGE || '/'}?e2e=1`); await p.waitForTimeout(1500);
   return { ctx, p };
 }
 const toEditor = (p) => p.waitForFunction(() => document.getElementById('app')?.dataset.state === 'editor', null, { timeout: 60000 });
@@ -87,6 +91,34 @@ if (scenario === 'sample') {
   await playFromStart(p); await p.waitForTimeout(1500);
   await exportTo(p, 'custom');
   await p.waitForTimeout(1500); await ctx.close();
-} else { console.error('scenario: sample | styles | custom'); process.exit(1); }
+} else if (scenario === 'privacy' || scenario === 'srt') {
+  const { ctx, p } = await session(true); mark('home');
+  await p.waitForTimeout(1200);
+  await p.setInputFiles('#fileInput', input); mark('picked');
+  await toEditor(p); mark('editor');
+  await p.waitForTimeout(500); await playFromStart(p); mark('play');
+  await p.waitForTimeout(1400); await p.click(`.style-btn[data-style="${process.env.STYLE || 'clean'}"]`); mark('style');
+  await p.waitForTimeout(1800);
+  await exportTo(p, scenario);
+  if (scenario === 'srt') {
+    await p.waitForTimeout(800);
+    const dl = p.waitForEvent('download'); await p.locator('#srtBtn').scrollIntoViewIfNeeded(); await p.click('#srtBtn'); mark('srt');
+    await (await dl).saveAs(path.join(outDir, 'captions.srt'));
+  }
+  await p.waitForTimeout(1500); await ctx.close();
+  console.log('uploaded', sent);
+} else if (scenario === 'lang') {
+  const { ctx, p } = await session(true); mark('home');
+  await p.waitForTimeout(900);
+  await p.locator('#spokenLang').scrollIntoViewIfNeeded();
+  await p.selectOption('#spokenLang', process.env.SPOKEN || 'spanish'); await p.waitForTimeout(900); mark('lang');
+  await p.setInputFiles('#fileInput', input); mark('picked');
+  await toEditor(p); mark('editor');
+  await p.waitForTimeout(500); await playFromStart(p); mark('play');
+  await p.waitForTimeout(1400); await p.click(`.style-btn[data-style="${process.env.STYLE || 'box'}"]`); mark('style');
+  await p.waitForTimeout(1600);
+  await exportTo(p, 'lang');
+  await p.waitForTimeout(1200); await ctx.close();
+} else { console.error('scenario: sample | styles | custom | lang'); process.exit(1); }
 await b.close(); server.close();
 for (const f of readdirSync(outDir)) if (f.endsWith('.webm') && !f.startsWith('export')) renameSync(path.join(outDir, f), path.join(outDir, 'screen.webm'));
